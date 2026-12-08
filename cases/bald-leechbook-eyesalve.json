@@ -1,0 +1,31 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "bald-leechbook-eyesalve",
+  "title": "Bald's eyesalve",
+  "threads": [
+    "P4",
+    "P6"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "medieval",
+  "medium": "manuscript",
+  "claim": "A tenth-century Old English medical book gives a recipe for an eye infection: garlic, another plant of the onion family, wine and ox gall, left in a brass vessel for nine days. A team at Nottingham made it up in 2015 and found that it killed methicillin-resistant Staphylococcus aureus in laboratory models, and that leaving out any ingredient or the waiting time removed most of the effect.",
+  "bearing": "A complete old recipe did better than its parts, which is what one would expect if it had been refined by trial without theory.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "One recipe was chosen for testing; there is no report of how many others in the same book fail.",
+    "The results are from laboratory and mouse-wound models, not from patients."
+  ],
+  "leads": [
+    {
+      "cite": "Harrison, F. et al., 'A 1,000-Year-Old Antimicrobial Remedy with Antistaphylococcal Activity', mBio 6 (2015)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "How was this recipe chosen from the book?"
+  ]
+}

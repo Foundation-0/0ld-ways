@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "stradivari-blind-tests",
+  "title": "The Stradivari secret under blind test",
+  "threads": [
+    "L1"
+  ],
+  "role": "cuts_against",
+  "region": "europe",
+  "era": "early-modern",
+  "medium": "embodied",
+  "claim": "It is widely believed that Cremonese violins of around 1700 have a quality that later makers lost the means to produce. In double-blind tests published from 2012, experienced soloists could not reliably tell old Italian violins from new ones and on average preferred new instruments.",
+  "bearing": "A famous lost-craft claim that failed when tested. The registry needs a base rate for lost-knowledge stories that turn out to be reputation.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Small numbers of instruments and players.",
+    "The tests address what players and listeners prefer, not every acoustic property."
+  ],
+  "leads": [
+    {
+      "cite": "Fritz, C. et al., 'Player preferences among new and old violins', PNAS 109 (2012)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Fritz, C. et al., 'Soloist evaluations of six Old Italian and six new violins', PNAS 111 (2014)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Have the results been repeated by an independent group?"
+  ]
+}

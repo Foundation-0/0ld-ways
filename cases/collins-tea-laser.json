@@ -1,0 +1,41 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "collins-tea-laser",
+  "title": "The TEA laser: a published design that only travelled with people",
+  "threads": [
+    "L1",
+    "V1"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "contemporary",
+  "medium": "embodied",
+  "claim": "Harry Collins studied British laboratories trying to build a TEA laser in the early 1970s. No laboratory succeeded from the published papers alone. The ones that succeeded had sustained personal contact with someone who had already built a working device.",
+  "bearing": "The clearest field study of the claim that some working knowledge does not pass through text. That is also the knowledge a text-trained model lacks.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "One technology at one moment; Collins later argued that the tacit component shrank as the field matured."
+  ],
+  "leads": [
+    {
+      "cite": "Collins, H. M., 'The TEA Set: Tacit Knowledge and Scientific Networks', Science Studies 4 (1974)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Collins, H. M., Changing Order: Replication and Induction in Scientific Practice (1985)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Polanyi, M., The Tacit Dimension (1966)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "How many laboratories were in the study and how many succeeded?",
+    "Has the result been repeated for other instruments or techniques?"
+  ]
+}

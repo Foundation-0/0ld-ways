@@ -1,0 +1,24 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-L1-02",
+  "thread": "L1",
+  "title": "Most lost-craft stories do not survive a blind test",
+  "statement": "Among crafts popularly said to be lost, most either were not superior to later work or have since been reproduced. The cases of real, unrecovered loss are a minority.",
+  "prediction": "When thirty or more popular lost-craft claims are each classified as reputation, reproduced or still lost, the first two classes hold the majority.",
+  "falsifier": "A majority of the sampled claims describe work that remains both unreproduced and superior under test.",
+  "control": "Take the claims from a fixed published list of 'lost technologies', not from memory, and classify each from sources before counting.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "blind tests of old and new violins (Fritz et al.)",
+    "Verhoeven et al. on wootz",
+    "no general survey is recalled; check for one"
+  ],
+  "cases": [
+    "stradivari-blind-tests",
+    "wootz-damascus-steel",
+    "roman-concrete",
+    "greek-fire"
+  ],
+  "first_probe": "Choose the published list and classify its first ten entries."
+}

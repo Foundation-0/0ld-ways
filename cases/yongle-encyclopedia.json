@@ -1,0 +1,30 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "yongle-encyclopedia",
+  "title": "The Yongle Encyclopedia",
+  "threads": [
+    "L3"
+  ],
+  "role": "supports",
+  "region": "east-asia",
+  "era": "medieval",
+  "medium": "manuscript",
+  "claim": "The Yongle dadian, completed in 1408, compiled earlier Chinese writing into more than 11,000 manuscript volumes. It was never printed. One further copy was made in the sixteenth century. Fewer than 4 per cent of the volumes are known to survive.",
+  "bearing": "A deliberate effort to preserve everything, defeated because the result existed in too few copies.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The volume count and the surviving fraction are recalled.",
+    "It preserved quotations from works otherwise lost, so its partial survival still rescued some texts."
+  ],
+  "leads": [
+    {
+      "cite": "Wilkinson, E., Chinese History: A New Manual (entry on the Yongle dadian)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "How many otherwise lost works were recovered from the surviving volumes in the eighteenth century?"
+  ]
+}

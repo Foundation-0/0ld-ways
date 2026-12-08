@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "lbd-evaluation",
+  "title": "Literature-based discovery after Swanson",
+  "threads": [
+    "P6"
+  ],
+  "role": "cuts_against",
+  "region": "global",
+  "era": "contemporary",
+  "medium": "digital",
+  "claim": "Three decades of automated literature-based discovery have produced many systems that propose links between unconnected literatures. Reviews of the field note that evaluation has leaned on rediscovering Swanson's original examples, that systems return very long lists of candidates, and that few proposed links have been confirmed by new experiments.",
+  "bearing": "If unjoined findings were common and easy to detect, the field built to find them should have a longer list of confirmed discoveries. The shortfall needs explaining.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "This is a recalled impression of review articles, not a count.",
+    "A low confirmation rate may reflect lack of follow-up, not lack of valid links."
+  ],
+  "leads": [
+    {
+      "cite": "Smalheiser, N. R., 'Literature-based discovery: Beyond the ABCs', Journal of the American Society for Information Science and Technology 63 (2012)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Henry, S. and McInnes, B. T., 'Literature Based Discovery: Models, methods, and trends', Journal of Biomedical Informatics 74 (2017)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Which hypotheses that originated in literature-based discovery were later confirmed by experiment? Compile the list."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "ising-hopfield-schelling",
+  "title": "Ising, Hopfield, Schelling: identity or analogy",
+  "threads": [
+    "P3"
+  ],
+  "role": "ambiguous",
+  "region": "global",
+  "era": "contemporary",
+  "medium": "print",
+  "claim": "The Hopfield model of associative memory is mathematically an Ising spin system with learned couplings, and Hopfield presented it that way. Schelling's model of residential segregation is often described as an Ising model as well, but the correspondence there is partial and depends on which version of the model is used.",
+  "bearing": "Marks the line P3 has to draw. One pairing is an exact identity and the other is a family resemblance, and the same loose phrase is used for both.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The status of the Schelling correspondence is recalled only roughly."
+  ],
+  "leads": [
+    {
+      "cite": "Hopfield, J. J., 'Neural networks and physical systems with emergent collective computational abilities', PNAS 79 (1982)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Schelling, T. C., 'Dynamic models of segregation', Journal of Mathematical Sociology 1 (1971)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Vinković, D. and Kirman, A., 'A physical analogue of the Schelling model', PNAS 103 (2006)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Under what assumptions, exactly, does the Schelling model reduce to a spin system?"
+  ]
+}

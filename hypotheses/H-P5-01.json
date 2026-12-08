@@ -1,0 +1,25 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-P5-01",
+  "thread": "P5",
+  "title": "Independent agreement predicts replication",
+  "statement": "A claim about the mind that several traditions reached without contact is more likely to hold up under modern test than a claim found in only one.",
+  "prediction": "Among claims that have been tested, those coded as held by three or more unconnected traditions replicate at a higher rate than claims from a single tradition.",
+  "falsifier": "No difference in replication rate, or a difference that disappears once claims are matched for how easy they are to test.",
+  "control": "Independence is argued case by case from the historical record before outcomes are looked up. Claims with known contact between the traditions are excluded.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Huxley (1945)",
+    "Katz (1978)",
+    "Dahlsgaard, K., Peterson, C. and Seligman, M. E. P., 'Shared Virtue: The Convergence of Valued Human Strengths across Culture and History', Review of General Psychology 9 (2005)"
+  ],
+  "cases": [
+    "stoicism-cbt",
+    "contemplative-attention-training",
+    "perennialism-critique",
+    "axial-age",
+    "golden-rule"
+  ],
+  "first_probe": "Draft the criteria for independence and try them on the Greek and Indian traditions, where contact is attested."
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-L6-01",
+  "thread": "L6",
+  "title": "Premature discoveries lack one of five things",
+  "statement": "A correct result that fails to be taken up is missing at least one of: a mechanism, an instrument that makes it checkable, an institution to carry it, an incentive to use it, or a notation in which it is easy to work. The delay grows with the number missing.",
+  "prediction": "Coding each case for the five deficits gives at least one for nearly every case, and the time to uptake rises with the count.",
+  "falsifier": "Many delayed cases with none of the five, or no relation between the count and the delay.",
+  "control": "Two coders working separately from fixed definitions. Include promptly adopted discoveries from the same periods as a comparison group, since they should score near zero.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Stent, G. S., 'Prematurity and Uniqueness in Scientific Discovery', Scientific American 227 (1972)",
+    "Hook, E. B. (ed.), Prematurity in Scientific Discovery: On Resistance and Neglect (2002)"
+  ],
+  "cases": [
+    "mendel",
+    "kerala-series",
+    "ibn-al-nafis-pulmonary",
+    "semmelweis",
+    "continental-drift",
+    "bi-sheng-movable-type",
+    "hero-aeolipile",
+    "aristarchus-heliocentrism",
+    "n-rays"
+  ],
+  "first_probe": "Write the five definitions tightly enough for two people to code the seed cases the same way."
+}

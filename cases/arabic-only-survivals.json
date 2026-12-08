@@ -1,0 +1,39 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "arabic-only-survivals",
+  "title": "Greek works that survive only in Arabic",
+  "threads": [
+    "L3"
+  ],
+  "role": "ambiguous",
+  "region": "west-asia-north-africa",
+  "era": "medieval",
+  "medium": "manuscript",
+  "claim": "Books V to VII of Apollonius's Conics survive only in Arabic translation, and Book VIII is lost. Four books of Diophantus's Arithmetica missing from the Greek tradition were found in an Arabic manuscript at Mashhad and published in the 1980s. Several works of Galen and others have the same history.",
+  "bearing": "A change of language and medium that rescued texts instead of dropping them. The filter is selective in both directions, and what crossed was what ninth-century patrons wanted.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Translation is itself a filter: mathematics, medicine and philosophy crossed, and drama and history largely did not."
+  ],
+  "leads": [
+    {
+      "cite": "Toomer, G. J., Apollonius: Conics Books V to VII. The Arabic Translation of the Lost Greek Original (1990)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Sesiano, J., Books IV to VII of Diophantus' Arithmetica in the Arabic Translation Attributed to Qusta ibn Luqa (1982)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Gutas, D., Greek Thought, Arabic Culture (1998)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "What selection rule did the translation movement apply? The sibling repository bayt-al-hikma holds relevant material."
+  ]
+}

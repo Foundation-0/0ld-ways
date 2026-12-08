@@ -1,0 +1,29 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "fijian-food-taboos",
+  "title": "Fijian food taboos in pregnancy",
+  "threads": [
+    "P4"
+  ],
+  "role": "supports",
+  "region": "southeast-asia-oceania",
+  "era": "deep-time",
+  "medium": "oral",
+  "claim": "On Yasawa Island in Fiji, pregnant and nursing women avoid certain marine species. Henrich and Henrich found that the avoided species are those most likely to carry ciguatera toxin, that the taboos reduce poisoning, and that women learn them from senior female relatives without being given the toxicological reason.",
+  "bearing": "A measured case: the effect was quantified and the path of transmission traced.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "A single study at one site, by proponents of the theory."
+  ],
+  "leads": [
+    {
+      "cite": "Henrich, J. and Henrich, N., 'The evolution of cultural adaptations: Fijian food taboos protect against dangerous marine toxins', Proceedings of the Royal Society B 277 (2010)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Do neighbouring islands with different taboos show different poisoning rates?"
+  ]
+}

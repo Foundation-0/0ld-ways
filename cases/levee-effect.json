@@ -1,0 +1,29 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "levee-effect",
+  "title": "The levee effect",
+  "threads": [
+    "P2"
+  ],
+  "role": "supports",
+  "region": "americas",
+  "era": "modern",
+  "medium": "artefact",
+  "claim": "Gilbert White argued in 1945 that flood-control works reduce frequent small floods, which encourages building on the floodplain, so that when a flood exceeds the works the losses are greater than before. Flood damages in the United States rose through the twentieth century alongside spending on flood control.",
+  "bearing": "P2 with exposed property as the stock that accumulates behind the protection.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Rising damages also reflect general growth in wealth and population."
+  ],
+  "leads": [
+    {
+      "cite": "White, G. F., Human Adjustment to Floods: A Geographical Approach to the Flood Problem in the United States (1945)",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Do damages normalised for wealth and population still rise behind levees?"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "h-pylori",
+  "title": "Helicobacter pylori before 1982",
+  "threads": [
+    "L6",
+    "P6"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "modern",
+  "medium": "print",
+  "claim": "Spiral bacteria in the stomach were described several times from the late nineteenth century. In 1958 the Greek physician John Lykoudis began treating peptic ulcers with antibiotics, could not get the work published and was penalised for it. The bacterial cause of ulcers was established by Robin Warren and Barry Marshall from 1982.",
+  "bearing": "Repeated observation of the right answer that could not be absorbed, because the stomach was held to be sterile and ulcers were held to come from acid and stress.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "Details of the Lykoudis episode are recalled from a secondary source."
+  ],
+  "leads": [
+    {
+      "cite": "Marshall, B. (ed.), Helicobacter Pioneers: Firsthand Accounts from the Scientists Who Discovered Helicobacters, 1892-1982 (2002)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Warren, J. R. and Marshall, B., 'Unidentified curved bacilli on gastric epithelium in active chronic gastritis', The Lancet 321 (1983)",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "How many separate reports of gastric bacteria were published before 1982?"
+  ]
+}

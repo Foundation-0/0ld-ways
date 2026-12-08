@@ -1,0 +1,29 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "cast-trial",
+  "title": "The CAST trial and surrogate endpoints",
+  "threads": [
+    "P1"
+  ],
+  "role": "supports",
+  "region": "americas",
+  "era": "contemporary",
+  "medium": "print",
+  "claim": "After a heart attack, frequent abnormal beats on a heart tracing predict death, so drugs that suppress those beats were widely prescribed. The Cardiac Arrhythmia Suppression Trial, reported from 1989, found that two such drugs suppressed the beats and increased mortality.",
+  "bearing": "A clean medical instance: the proxy improved while the thing it stood for got worse.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Drug names and mortality figures are to be checked."
+  ],
+  "leads": [
+    {
+      "cite": "The Cardiac Arrhythmia Suppression Trial (CAST) Investigators, 'Preliminary report: effect of encainide and flecainide on mortality in a randomized trial of arrhythmia suppression after myocardial infarction', New England Journal of Medicine 321 (1989)",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "How many patients had been prescribed these drugs on the strength of the surrogate?"
+  ]
+}

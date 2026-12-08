@@ -1,0 +1,23 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-L2-01",
+  "thread": "L2",
+  "title": "Effective practices are lost by look-alike substitution",
+  "statement": "A practice that works for a reason its users cannot state is most often lost when a cheaper or more convenient variant that looks the same replaces it, and less often by being abandoned or banned.",
+  "prediction": "In documented losses of an effective practice, more than half involve a substitution that kept the visible features and removed the active one.",
+  "falsifier": "Most documented losses turn out to be abandonment, prohibition or the death of practitioners, with no look-alike substitute.",
+  "control": "Sample losses from histories of nutrition, medicine and agriculture by a stated rule; do not start from the famous cases.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Carpenter's histories of scurvy and beriberi",
+    "Henrich (2016) on causally opaque practices"
+  ],
+  "cases": [
+    "scurvy-royal-navy",
+    "beriberi-polished-rice",
+    "nixtamalization-pellagra",
+    "cassava-konzo"
+  ],
+  "first_probe": "Code the four seed cases for the kind of loss event, then look for ten more cases of deficiency or food processing."
+}

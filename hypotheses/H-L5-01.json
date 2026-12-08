@@ -1,0 +1,22 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-L5-01",
+  "thread": "L5",
+  "title": "Outsiders and incidental records hold the obvious",
+  "statement": "Everyday practice that insiders did not think worth describing is recorded at a much higher rate by outsiders and in documents made for other purposes.",
+  "prediction": "For a given society and period, travellers' accounts, court depositions, phrasebooks and account books mention routine practices (sleep, meals, washing, care of children) more often per page than that society's own literary and scholarly writing.",
+  "falsifier": "No difference in rate, or the insiders' deliberate writing records more.",
+  "control": "The same society and period for both kinds of source; the practices to be counted are listed before reading.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Ekirch's use of depositions for sleep",
+    "social history and microhistory generally; the idea is common, a rate comparison may not exist"
+  ],
+  "cases": [
+    "segmented-sleep",
+    "roman-dodecahedra",
+    "greek-music-lost"
+  ],
+  "first_probe": "Pick one society with both kinds of source digitised and a list of ten routine practices."
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "polynesian-wayfinding",
+  "title": "Pacific wayfinding and its revival",
+  "threads": [
+    "L1",
+    "L4"
+  ],
+  "role": "supports",
+  "region": "southeast-asia-oceania",
+  "era": "deep-time",
+  "medium": "embodied",
+  "claim": "Navigation across the open Pacific without instruments, by star paths, swells, birds and cloud signs, had nearly disappeared from Polynesia by the mid twentieth century, and some scholars held that deliberate long voyages had never been possible. The practice survived in parts of Micronesia. Mau Piailug of Satawal navigated the canoe Hōkūle‘a from Hawai‘i to Tahiti in 1976 and later taught Hawaiian navigators.",
+  "bearing": "Knowledge that was nearly lost because it lived in a few people, and that was recovered only because one lineage remained and chose to teach outside it.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "'Nearly lost' needs a count of practising navigators by decade."
+  ],
+  "leads": [
+    {
+      "cite": "Lewis, D., We, the Navigators: The Ancient Art of Landfinding in the Pacific (1972)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Finney, B., Hokule'a: The Way to Tahiti (1979)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Gladwin, T., East Is a Big Bird: Navigation and Logic on Puluwat Atoll (1970)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "How much of what is now taught is Carolinian practice and how much is modern reconstruction?"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "backprop-rediscoveries",
+  "title": "Reverse-mode differentiation, repeatedly",
+  "threads": [
+    "P3",
+    "P6"
+  ],
+  "role": "supports",
+  "region": "global",
+  "era": "contemporary",
+  "medium": "print",
+  "claim": "The efficient method for computing gradients of a composed function by passing derivatives backwards was developed in optimal control around 1960, described as a general technique by Linnainmaa in 1970, proposed for neural networks by Werbos in 1974 and made famous by Rumelhart, Hinton and Williams in 1986.",
+  "bearing": "Another dated chain of rediscovery, across control theory, numerical analysis and machine learning.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Priority is contested, and the attributions here are a recalled summary."
+  ],
+  "leads": [
+    {
+      "cite": "Griewank, A., 'Who Invented the Reverse Mode of Differentiation?', Documenta Mathematica, Extra Volume ISMP (2012)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Rumelhart, D. E., Hinton, G. E. and Williams, R. J., 'Learning representations by back-propagating errors', Nature 323 (1986)",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "What did the 1986 authors know of the earlier work?"
+  ]
+}

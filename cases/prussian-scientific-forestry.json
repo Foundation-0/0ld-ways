@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "prussian-scientific-forestry",
+  "title": "Prussian scientific forestry",
+  "threads": [
+    "P1",
+    "P2"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "early-modern",
+  "medium": "embodied",
+  "claim": "German state foresters of the late eighteenth century measured forests by the volume of saleable timber and replaced mixed woodland with even-aged stands of a single conifer species. The first rotation gave high yields. Later rotations declined, and the decline was traced to the loss of the underbrush, deadwood, soil life and mix of species that the yield measure had left out.",
+  "bearing": "The founding case for P1 in James Scott's account: a system rebuilt to fit its measure, which then failed through what the measure omitted.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The account as usually cited comes from Scott, who relies on secondary forestry history; the size of the decline needs a primary source."
+  ],
+  "leads": [
+    {
+      "cite": "Scott, J. C., Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed (1998), ch. 1",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Lowood, H. E., 'The Calculating Forester: Quantification, Cameral Science, and the Emergence of Scientific Forestry Management in Germany', in The Quantifying Spirit in the Eighteenth Century (1990)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "What do German forestry records show for yield across the first three rotations?"
+  ]
+}

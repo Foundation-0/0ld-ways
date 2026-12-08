@@ -1,0 +1,29 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "roman-dodecahedra",
+  "title": "Roman dodecahedra",
+  "threads": [
+    "L5"
+  ],
+  "role": "ambiguous",
+  "region": "europe",
+  "era": "antiquity",
+  "medium": "artefact",
+  "claim": "More than a hundred small hollow bronze dodecahedra, with knobs at the corners and holes of different sizes in the faces, have been found in the north-western Roman provinces and dated to roughly the second to fourth centuries. No surviving text or image mentions them. Their purpose is unknown.",
+  "bearing": "Objects common enough to be found by the hundred, which nobody thought to describe. Ambiguous because 'too ordinary to mention' is only one explanation; they may have been restricted or ritual objects.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The count and date range are recalled."
+  ],
+  "leads": [
+    {
+      "cite": "Guggenberger, M., 'The Gallo-Roman Dodecahedron', The Mathematical Intelligencer 35 (2013)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Do find contexts (graves, hoards, workshops, camps) favour any one explanation?"
+  ]
+}

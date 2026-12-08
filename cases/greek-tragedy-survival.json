@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "greek-tragedy-survival",
+  "title": "The survival of Greek tragedy",
+  "threads": [
+    "L3"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "antiquity",
+  "medium": "manuscript",
+  "claim": "Of roughly 120 plays attributed to Sophocles, seven survive complete. Seven survive of some 70 to 90 by Aeschylus, and 18 or 19 of about 90 by Euripides. The seven-play sets descend from selections made for teaching in later antiquity. About nine of the Euripides plays survive for a different reason: one volume of an alphabetically ordered complete edition happened to be copied.",
+  "bearing": "The survival of a whole literature was decided by a school syllabus and by one accident. The accident gives a rare chance sample to set beside the selected one.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Totals for the lost plays come from ancient catalogues and vary by source.",
+    "The authorship of Rhesus and of Prometheus Bound is disputed."
+  ],
+  "leads": [
+    {
+      "cite": "Reynolds, L. D. and Wilson, N. G., Scribes and Scholars: A Guide to the Transmission of Greek and Latin Literature (4th ed., 2013)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Zuntz, G., An Inquiry into the Transmission of the Plays of Euripides (1965)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Which plays exactly form the alphabetic group, and how do they differ in kind from the select plays?"
+  ]
+}

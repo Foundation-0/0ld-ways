@@ -1,0 +1,24 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-P3-02",
+  "thread": "P3",
+  "title": "A short list of trade-offs recurs",
+  "statement": "A small number of trade-offs (explore against exploit, stability against plasticity, efficiency against resilience, speed against accuracy, fit against generality) account for most of the design tensions described in fields that study adaptive systems, and some reduce formally to others.",
+  "prediction": "A survey of the trade-offs named in textbooks of five such fields can be sorted into ten or fewer classes by formal structure, with at least two classes shown to be the same problem.",
+  "falsifier": "The named trade-offs do not reduce: sorting needs dozens of classes, or no two classes can be mapped to one another.",
+  "control": "Sorting is by written formal statement, not by name, and a second person sorts independently.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Geman, S., Bienenstock, E. and Doursat, R., 'Neural networks and the bias/variance dilemma', Neural Computation 4 (1992)",
+    "March (1991)",
+    "Wolpert, D. H. and Macready, W. G., 'No free lunch theorems for optimization', IEEE Transactions on Evolutionary Computation 1 (1997)",
+    "Del Giudice, M. and Crespi, B. J., 'Basic functional trade-offs in cognition: An integrative framework', Cognition 179 (2018)"
+  ],
+  "cases": [
+    "explore-exploit",
+    "scaling-laws"
+  ],
+  "first_probe": "Collect the formal statements of five trade-offs and attempt one reduction.",
+  "notes": "The most speculative entry in the ledger. The origin answer said that 'no one has drawn the periodic table'; that statement is itself unchecked."
+}

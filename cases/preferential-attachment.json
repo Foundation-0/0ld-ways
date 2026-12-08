@@ -1,0 +1,50 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "preferential-attachment",
+  "title": "Rich-get-richer, derived four times",
+  "threads": [
+    "P3",
+    "P6"
+  ],
+  "role": "supports",
+  "region": "global",
+  "era": "modern",
+  "medium": "print",
+  "claim": "The mechanism in which new units attach to existing ones in proportion to their current size, producing a power-law distribution, was derived by Yule for species per genus (1925), by Simon for word frequencies and city sizes (1955), by Price for citations (1976) and by Barabási and Albert for network links (1999), each largely without reference to the earlier work.",
+  "bearing": "A dated sequence of rediscovery that can be used to measure how slowly a result crosses the boundaries between fields.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Whether many empirical distributions really are power laws is disputed."
+  ],
+  "leads": [
+    {
+      "cite": "Yule, G. U., 'A Mathematical Theory of Evolution, Based on the Conclusions of Dr. J. C. Willis', Philosophical Transactions of the Royal Society B 213 (1925)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Simon, H. A., 'On a class of skew distribution functions', Biometrika 42 (1955)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Price, D. de S., 'A general theory of bibliometric and other cumulative advantage processes', Journal of the American Society for Information Science 27 (1976)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Barabási, A.-L. and Albert, R., 'Emergence of scaling in random networks', Science 286 (1999)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Clauset, A., Shalizi, C. R. and Newman, M. E. J., 'Power-law distributions in empirical data', SIAM Review 51 (2009)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Which of the later papers cite which of the earlier ones?"
+  ]
+}

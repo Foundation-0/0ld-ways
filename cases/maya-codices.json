@@ -1,0 +1,36 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "maya-codices",
+  "title": "The burning of the Maya books",
+  "threads": [
+    "L4",
+    "L3"
+  ],
+  "role": "supports",
+  "region": "americas",
+  "era": "medieval",
+  "medium": "manuscript",
+  "claim": "In 1562 the Franciscan Diego de Landa had Maya books burned at Maní in Yucatán, and similar destruction took place elsewhere. Four pre-conquest Maya codices are known to survive. They deal mainly with the calendar, astronomy and ritual.",
+  "bearing": "A written literature was destroyed because its holders had been conquered and its content was judged false by the conquerors.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "The number burned at Maní comes from Landa's own account.",
+    "The fourth codex was accepted as authentic only recently."
+  ],
+  "leads": [
+    {
+      "cite": "Landa, D. de, Relación de las cosas de Yucatán (c. 1566)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Coe, M. D., Breaking the Maya Code (1992)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Which genres are attested in inscriptions or colonial-era copies and absent from the four survivors?"
+  ]
+}

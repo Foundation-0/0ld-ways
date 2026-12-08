@@ -1,0 +1,30 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "naskapi-scapulimancy",
+  "title": "Caribou shoulder-blade divination",
+  "threads": [
+    "P4"
+  ],
+  "role": "ambiguous",
+  "region": "americas",
+  "era": "deep-time",
+  "medium": "oral",
+  "claim": "Naskapi hunters heated a caribou shoulder blade over coals and read the cracks to decide where to hunt. Omar Khayyam Moore proposed in 1957 that the practice works as a randomising device, which stops hunters returning to the same places and stops prey learning their habits.",
+  "bearing": "A much-quoted example of a practice whose stated reason is false and whose effect is claimed to be real. It is ambiguous because the claimed effect has never been measured.",
+  "evidence_status": "recalled",
+  "confidence": "low",
+  "caveats": [
+    "No data show that the practice randomised effectively or that randomising improved hunting.",
+    "The example is repeated in the literature largely on Moore's authority."
+  ],
+  "leads": [
+    {
+      "cite": "Moore, O. K., 'Divination: A New Perspective', American Anthropologist 59 (1957)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Has anyone modelled whether randomised search beats informed search for this prey?"
+  ]
+}

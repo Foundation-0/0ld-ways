@@ -1,0 +1,36 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "wootz-damascus-steel",
+  "title": "Wootz and the patterned Damascus blade",
+  "threads": [
+    "L1"
+  ],
+  "role": "supports",
+  "region": "south-asia",
+  "era": "medieval",
+  "medium": "embodied",
+  "claim": "Crucible steel from South India and Sri Lanka, known as wootz, was forged into blades with a characteristic surface pattern. Production of patterned blades stopped by about the nineteenth century and later smiths could not reproduce them. Verhoeven, Pendray and Dauksch argued in 1998 that the pattern needs trace carbide-forming elements such as vanadium in the ingot, so the technique failed when the ore source changed, and they reproduced the pattern on that basis.",
+  "bearing": "A craft that depended on an ingredient its practitioners could not have named, so it could not be written down or rebuilt when the supply changed.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "Ore exhaustion is one hypothesis; disrupted trade and broken smithing lineages are others.",
+    "A 2006 report of carbon nanotubes in a Damascus blade is often cited as proof of lost nanotechnology; treat that reading as contested."
+  ],
+  "leads": [
+    {
+      "cite": "Verhoeven, J. D., Pendray, A. H. and Dauksch, W. E., 'The Key Role of Impurities in Ancient Damascus Steel Blades', JOM 50(9) (1998)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Reibold, M. et al., 'Carbon nanotubes in an ancient Damascus sabre', Nature 444 (2006)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "When and where is the last securely dated traditional production?",
+    "Has an independent laboratory compared the modern reproduction with period blades?"
+  ]
+}

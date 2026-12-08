@@ -1,0 +1,20 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-L5-02",
+  "thread": "L5",
+  "title": "Baselines shift outside ecology",
+  "statement": "The resetting of 'normal' from one generation to the next, documented for fish stocks, also occurs for other slowly changing conditions.",
+  "prediction": "Older and younger people in the same place differ in what they report as normal for the darkness of the night sky, the abundance of insects or ambient noise, in the direction of the measured change.",
+  "falsifier": "No difference between age groups where instruments show a long-term change.",
+  "control": "Places with instrument records; all age groups asked the same questions.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Soga, M. and Gaston, K. J., 'Shifting baseline syndrome: causes, consequences, and implications', Frontiers in Ecology and the Environment 16 (2018)",
+    "Papworth, S. K. et al., 'Evidence for shifting baseline syndrome in conservation', Conservation Letters 2 (2009)"
+  ],
+  "cases": [
+    "shifting-baselines"
+  ],
+  "first_probe": "Read the Soga and Gaston review for evidence from outside fisheries."
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "shingles-vaccine-dementia",
+  "title": "The shingles vaccine and dementia",
+  "threads": [
+    "P6"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "contemporary",
+  "medium": "digital",
+  "claim": "In Wales, eligibility for the shingles vaccine was set by date of birth, so people born a few weeks apart differed sharply in whether they were vaccinated and in little else. A study published in 2025 used that cut-off and reported that vaccination lowered new diagnoses of dementia over seven years by about a fifth.",
+  "bearing": "A possibly important effect that sat unnoticed in routine health records until someone used an accident of policy to look for it.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The size of the effect and the publication details are recalled.",
+    "The mechanism is unknown, and the effect appeared stronger in women."
+  ],
+  "leads": [
+    {
+      "cite": "Eyting, M. et al., 'A natural experiment on the effect of herpes zoster vaccination on dementia', Nature (2025)",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Has the result been repeated with the eligibility rules of another country?"
+  ]
+}

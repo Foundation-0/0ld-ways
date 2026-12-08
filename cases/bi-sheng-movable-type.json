@@ -1,0 +1,34 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "bi-sheng-movable-type",
+  "title": "Movable type before Gutenberg",
+  "threads": [
+    "L6"
+  ],
+  "role": "supports",
+  "region": "east-asia",
+  "era": "medieval",
+  "medium": "embodied",
+  "claim": "Shen Kuo's Dream Pool Essays describes movable type of baked clay made by Bi Sheng in the 1040s. Woodblock printing remained the main method in China. In Korea, a book printed with cast metal type, the Jikji, is dated 1377. Gutenberg's press dates from the 1450s.",
+  "bearing": "The same invention had very different consequences depending on script, materials and the market for print. The receiving conditions decided the outcome, not the idea.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "That European printing owed anything to East Asian type is unproven."
+  ],
+  "leads": [
+    {
+      "cite": "Shen Kuo, Mengxi bitan (Dream Pool Essays), c. 1088",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Tsien Tsuen-hsuin, Paper and Printing, in Needham, J., Science and Civilisation in China, vol. 5 part 1 (1985)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "What were the relative costs of woodblock and type for a Chinese text of the period?"
+  ]
+}

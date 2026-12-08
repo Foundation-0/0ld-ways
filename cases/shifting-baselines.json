@@ -1,0 +1,39 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "shifting-baselines",
+  "title": "Shifting baselines",
+  "threads": [
+    "L5"
+  ],
+  "role": "supports",
+  "region": "global",
+  "era": "modern",
+  "medium": "oral",
+  "claim": "Daniel Pauly observed in 1995 that each generation of fisheries scientists takes the stock sizes at the start of its own career as the baseline, so long declines go unmeasured. Surveys of fishers in the Gulf of California found that older fishers named many more species and sites as once abundant than younger ones did. Historical reconstructions suggest that coastal ecosystems were altered long before scientific monitoring began.",
+  "bearing": "The knowledge lost here is what normal used to be. Nobody recorded it, because it was simply the state of the world.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Historical accounts of abundance are hard to calibrate, and some are exaggerated."
+  ],
+  "leads": [
+    {
+      "cite": "Pauly, D., 'Anecdotes and the shifting baseline syndrome of fisheries', Trends in Ecology and Evolution 10 (1995)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Sáenz-Arroyo, A. et al., 'Rapidly shifting environmental baselines among fishers of the Gulf of California', Proceedings of the Royal Society B 272 (2005)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Jackson, J. B. C. et al., 'Historical Overfishing and the Recent Collapse of Coastal Ecosystems', Science 293 (2001)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Does the effect appear outside ecology, for example in what people take to be a normal night sky?"
+  ]
+}

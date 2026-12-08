@@ -1,0 +1,29 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "hero-aeolipile",
+  "title": "Hero's steam engine",
+  "threads": [
+    "L6"
+  ],
+  "role": "ambiguous",
+  "region": "west-asia-north-africa",
+  "era": "antiquity",
+  "medium": "manuscript",
+  "claim": "Hero of Alexandria, in the first century CE, described a sphere that spins on its axis when steam escapes from bent nozzles. It is often cited as a steam engine invented seventeen centuries too early.",
+  "bearing": "Tests how far the 'too early' idea can be pushed. The device shows a principle, but without cylinders, accurate boring, strong iron or a use for the power, it was not an engine that anyone failed to adopt.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "Counterfactual claims about an ancient industrial revolution cannot be tested."
+  ],
+  "leads": [
+    {
+      "cite": "Hero of Alexandria, Pneumatica II.11",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "How much useful work could the device as described deliver?"
+  ]
+}

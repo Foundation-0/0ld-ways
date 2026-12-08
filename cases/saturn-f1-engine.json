@@ -1,0 +1,34 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "saturn-f1-engine",
+  "title": "The F-1 engine: the plans survived, the practice did not",
+  "threads": [
+    "L1"
+  ],
+  "role": "ambiguous",
+  "region": "americas",
+  "era": "contemporary",
+  "medium": "embodied",
+  "claim": "It is often said that NASA lost the plans for the Saturn V. The drawings and documents were kept. What was not kept was the fabrication practice: each F-1 engine carried hand work and undocumented fixes, and the people and tooling dispersed. Around 2012 to 2013 NASA engineers dismantled and test-fired surviving F-1 hardware to relearn how it worked.",
+  "bearing": "Corrects a popular lost-knowledge story and leaves a sharper one: the documentation survived and the capability still did not.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The account of the 2013 work comes from journalism and agency publicity."
+  ],
+  "leads": [
+    {
+      "cite": "Hutchinson, L., 'How NASA brought the monstrous F-1 moon rocket engine back to life', Ars Technica (April 2013)",
+      "kind": "popular",
+      "checked": false
+    },
+    {
+      "cite": "Young, A., The Saturn V F-1 Engine: Powering Apollo into History (2008)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Is there a primary NASA source on what could not be recovered from the drawings?"
+  ]
+}

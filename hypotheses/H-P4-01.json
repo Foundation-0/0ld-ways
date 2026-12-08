@@ -1,0 +1,25 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-P4-01",
+  "thread": "P4",
+  "title": "Stated reasons do not predict efficacy",
+  "statement": "Among traditional practices with a testable outcome, whether the stated reason is true tells you little about whether the practice works.",
+  "prediction": "In a sample drawn without knowledge of efficacy, the truth of the stated reason and the measured effect are close to uncorrelated.",
+  "falsifier": "A strong positive association: practices with sound stated reasons work and those with unsound reasons do not.",
+  "control": "Sample practices from an ethnographic or textual corpus by a rule fixed in advance, so that famous successes are not over-drawn.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Henrich (2016); the claim is his in outline, the sampled test may not have been done",
+    "Boyd, R. and Richerson, P. J., Culture and the Evolutionary Process (1985)"
+  ],
+  "cases": [
+    "nixtamalization-pellagra",
+    "cassava-konzo",
+    "fijian-food-taboos",
+    "naskapi-scapulimancy",
+    "variolation-onesimus",
+    "scurvy-royal-navy"
+  ],
+  "first_probe": "Find out whether the Human Relations Area Files code stated reasons in a usable way."
+}

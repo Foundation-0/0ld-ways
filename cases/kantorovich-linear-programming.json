@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "kantorovich-linear-programming",
+  "title": "Linear programming, twice",
+  "threads": [
+    "P6",
+    "L6"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "modern",
+  "medium": "print",
+  "claim": "Leonid Kantorovich published a method for the optimal allocation of resources in Leningrad in 1939. It was not known to the Western researchers who developed linear programming in the late 1940s. The two bodies of work were connected in the late 1950s.",
+  "bearing": "A barrier of language and politics kept two halves of one subject apart for about twenty years.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Within the Soviet Union the work was also sidelined, for ideological reasons."
+  ],
+  "leads": [
+    {
+      "cite": "Kantorovich, L. V., 'Mathematical Methods of Organizing and Planning Production' (1939), English translation in Management Science 6 (1960)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Dantzig, G. B., Linear Programming and Extensions (1963)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Which other Soviet-era results had a Western twin, and what was the typical lag?"
+  ]
+}

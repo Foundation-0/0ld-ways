@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "terra-preta",
+  "title": "Amazonian dark earths",
+  "threads": [
+    "L4",
+    "L1"
+  ],
+  "role": "supports",
+  "region": "americas",
+  "era": "antiquity",
+  "medium": "artefact",
+  "claim": "Patches of deep, dark, fertile soil rich in charcoal, pottery and nutrients occur across the Amazon basin, in a region where soils are otherwise poor. They were formed by settlement before European contact, over centuries, and remain fertile. The populations that made them collapsed after contact, and the method was not recorded.",
+  "bearing": "The knowledge survives only as its product. The soil can be studied, but the practice has to be inferred.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "Whether the soils were made on purpose or built up as middens is debated."
+  ],
+  "leads": [
+    {
+      "cite": "Glaser, B. et al., 'The Terra Preta phenomenon: a model for sustainable agriculture in the humid tropics', Naturwissenschaften 88 (2001)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Lehmann, J. et al. (eds), Amazonian Dark Earths: Origin, Properties, Management (2003)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Do any present-day Amazonian communities make such soils, and by what method?"
+  ]
+}

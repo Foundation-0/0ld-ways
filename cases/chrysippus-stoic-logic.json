@@ -1,0 +1,40 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "chrysippus-stoic-logic",
+  "title": "Stoic logic and the lost works of Chrysippus",
+  "threads": [
+    "L3",
+    "L6"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "antiquity",
+  "medium": "manuscript",
+  "claim": "Chrysippus is credited with more than 700 works, none of which survives whole. Stoic logic, a logic of propositions distinct from Aristotle's logic of terms, is known from fragments and hostile summaries. It was regarded as a minor variant of Aristotelian logic until the twentieth century, when Łukasiewicz and then Mates showed that it anticipated modern propositional logic.",
+  "bearing": "Loss in two stages: the texts were not recopied, and what remained could not be read correctly until the same ideas had been reinvented.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "'Anticipated' needs care; the match is at the level of the connectives and the inference schemata."
+  ],
+  "leads": [
+    {
+      "cite": "Mates, B., Stoic Logic (1953)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Bobzien, S., 'Logic', in The Cambridge Companion to the Stoics (2003)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Diogenes Laertius, Lives of Eminent Philosophers VII.180-202",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "What else in the fragments is being misread now because its modern counterpart has not yet been invented?"
+  ]
+}

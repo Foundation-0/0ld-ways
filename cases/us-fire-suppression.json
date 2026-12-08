@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "us-fire-suppression",
+  "title": "A century of fire suppression in the western United States",
+  "threads": [
+    "P2"
+  ],
+  "role": "supports",
+  "region": "americas",
+  "era": "modern",
+  "medium": "embodied",
+  "claim": "From the early twentieth century the US Forest Service aimed to put out every wildfire, a goal formalised in 1935 as control by ten o'clock the next morning. In forests adapted to frequent low-intensity fire, fuel built up, and those forests now burn in larger and more severe fires than their historical pattern.",
+  "bearing": "The model case for P2: removing small events let a stock accumulate, and the stock then discharged at larger scale.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Warming and drought contribute to recent fire severity and are hard to separate out.",
+    "The effect applies to dry forests with frequent natural fire, not to all forest types."
+  ],
+  "leads": [
+    {
+      "cite": "Pyne, S. J., Fire in America: A Cultural History of Wildland and Rural Fire (1982)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Stephens, S. L. and Ruth, L. W., 'Federal Forest-Fire Policy in the United States', Ecological Applications 15 (2005)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "How much of the change in burn severity do attribution studies assign to fuel and how much to climate?"
+  ]
+}

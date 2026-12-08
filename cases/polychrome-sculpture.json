@@ -1,0 +1,29 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "polychrome-sculpture",
+  "title": "Painted marble",
+  "threads": [
+    "L5"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "antiquity",
+  "medium": "artefact",
+  "claim": "Greek and Roman marble sculpture and architecture were painted. The paint weathered away or was cleaned off, and from the eighteenth century white marble was taken as the classical ideal. Pigment traces seen under ultraviolet and raking light have allowed reconstructions of the original colouring.",
+  "bearing": "Contemporaries had no reason to remark that statues were painted. A later aesthetic was then built on the loss.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Reconstructions show the pigments detected, usually as flat colour; the original finish, with shading and glazes, is conjecture."
+  ],
+  "leads": [
+    {
+      "cite": "Brinkmann, V. and Wünsche, R. (eds), Gods in Color: Painted Sculpture of Classical Antiquity (2007)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Which ancient texts do mention painted statues, and how were those passages read before the pigment evidence?"
+  ]
+}

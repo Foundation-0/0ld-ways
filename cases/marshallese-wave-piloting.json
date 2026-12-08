@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "marshallese-wave-piloting",
+  "title": "Marshallese wave piloting and stick charts",
+  "threads": [
+    "L1",
+    "L4"
+  ],
+  "role": "supports",
+  "region": "southeast-asia-oceania",
+  "era": "deep-time",
+  "medium": "embodied",
+  "claim": "Marshallese navigators located islands by feeling how swells are bent and reflected by land that is out of sight, and taught the patterns with stick charts. Nuclear testing, displacement and restrictions on who could learn left very few practitioners by the late twentieth century. Anthropologists and oceanographers worked with surviving navigators in the 2000s to document and test the method.",
+  "bearing": "A body of physical knowledge about wave behaviour held entirely in trained perception.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "Whether the wave features navigators describe match measured ocean dynamics is only partly established."
+  ],
+  "leads": [
+    {
+      "cite": "Genz, J. et al., 'Wave Navigation in the Marshall Islands: Comparing Indigenous and Western Scientific Knowledge of the Ocean', Oceanography 22(2) (2009)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Ascher, M., 'Models and Maps from the Marshall Islands: A Case in Ethnomathematics', Historia Mathematica 22 (1995)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Which of the named swell features have been confirmed by instrument?"
+  ]
+}

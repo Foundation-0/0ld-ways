@@ -1,0 +1,34 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "library-of-alexandria",
+  "title": "The Library of Alexandria: fire or neglect",
+  "threads": [
+    "L3"
+  ],
+  "role": "cuts_against",
+  "region": "west-asia-north-africa",
+  "era": "antiquity",
+  "medium": "manuscript",
+  "claim": "The popular account holds that ancient knowledge was lost when the Library of Alexandria burned. The evidence for a single destroying fire is weak. Historians describe a long decline through loss of patronage, the expulsion of scholars in the second century BCE, war damage in the third century CE and the ordinary decay of papyrus that nobody recopied.",
+  "bearing": "Cuts against catastrophe as the main cause of loss. If the pattern is general, loss is mostly a failure of routine maintenance, which changes what one would do to prevent it.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "The size of the collection is unknown; ancient figures are unreliable."
+  ],
+  "leads": [
+    {
+      "cite": "Bagnall, R. S., 'Alexandria: Library of Dreams', Proceedings of the American Philosophical Society 146 (2002)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Canfora, L., The Vanished Library (1989)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "For which lost works can loss at Alexandria specifically be shown?"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "ridge-tikhonov-family",
+  "title": "Regularisation under several names",
+  "threads": [
+    "P3"
+  ],
+  "role": "supports",
+  "region": "global",
+  "era": "contemporary",
+  "medium": "print",
+  "claim": "Adding a penalty on the squared size of the solution, to stabilise an ill-posed estimate, was introduced as Tikhonov regularisation for inverse problems, as ridge regression in statistics and as weight decay in neural networks. It is equivalent to placing a Gaussian prior on the parameters.",
+  "bearing": "A small exact equivalence that practitioners in each field often learn without the others.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [],
+  "leads": [
+    {
+      "cite": "Tikhonov, A. N., 'Solution of incorrectly formulated problems and the regularization method', Soviet Mathematics Doklady 4 (1963)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Hoerl, A. E. and Kennard, R. W., 'Ridge Regression: Biased Estimation for Nonorthogonal Problems', Technometrics 12 (1970)",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Did Hoerl and Kennard know of Tikhonov's work?"
+  ]
+}

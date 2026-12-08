@@ -1,0 +1,31 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "tsunami-stones",
+  "title": "Japanese tsunami stones",
+  "threads": [
+    "L2",
+    "L4"
+  ],
+  "role": "ambiguous",
+  "region": "east-asia",
+  "era": "early-modern",
+  "medium": "artefact",
+  "claim": "Hundreds of stone markers along the north-east coast of Japan record past tsunami, and some carry instructions. One at Aneyoshi warns against building below it, and the houses above it were not reached by the 2011 tsunami. Many other stones had been built past.",
+  "bearing": "The reverse of the scurvy case. Here the reason was carved in stone and the practice still eroded, which shows that storing a reason is not the same as transmitting it.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The number of stones and the proportion heeded are not established here.",
+    "The Aneyoshi account comes mainly from press reporting."
+  ],
+  "leads": [
+    {
+      "cite": "Fackler, M., 'Tsunami Warnings, Written in Stone', New York Times (20 April 2011)",
+      "kind": "popular",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Is there a survey of marker positions against the 2011 inundation line and settlement dates?"
+  ]
+}

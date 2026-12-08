@@ -1,0 +1,30 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "medicinal-knowledge-single-language",
+  "title": "Medicinal plant knowledge held in one language",
+  "threads": [
+    "L4"
+  ],
+  "role": "supports",
+  "region": "global",
+  "era": "deep-time",
+  "medium": "oral",
+  "claim": "A study of medicinal plant uses recorded among indigenous groups in North America, north-west Amazonia and New Guinea found that more than three quarters of the recorded uses were known in only one language, and that this unique knowledge was concentrated in threatened languages.",
+  "bearing": "Puts a number on how much practical knowledge has no second copy.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "'Known in one language' reflects what ethnobotanists recorded, which is a filter of its own.",
+    "A recorded use is not a demonstrated effect; see P4."
+  ],
+  "leads": [
+    {
+      "cite": "Cámara-Leret, R. and Bascompte, J., 'Language extinction triggers the loss of unique medicinal knowledge', PNAS 118 (2021)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Is there a comparable estimate for craft or agricultural knowledge?"
+  ]
+}

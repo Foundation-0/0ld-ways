@@ -1,0 +1,25 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-L4-01",
+  "thread": "L4",
+  "title": "Oral accounts of geological events beat a matched null",
+  "statement": "Oral traditions tied to particular places preserve real events over thousands of years, at a rate above what loose matching of stories to features would produce.",
+  "prediction": "When stories are paired with candidate events under rules fixed in advance, the real pairs of story and place match dated events more often than shuffled pairs do.",
+  "falsifier": "Shuffled pairs of story and place match some dated event about as often as the real pairs.",
+  "control": "The shuffled pairing is the null. The matching rules and the list of candidate events are fixed before any pairing is scored.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Nunn and Reid (2016)",
+    "Vitaliano (1973)",
+    "Piccardi, L. and Masse, W. B. (eds), Myth and Geology (2007)",
+    "Kelly, L., Knowledge and Power in Prehistoric Societies (2015)"
+  ],
+  "cases": [
+    "aboriginal-sea-level-memory",
+    "klamath-mazama",
+    "simeulue-smong",
+    "hamlets-mill"
+  ],
+  "first_probe": "Write the matching rules for the Australian coastal stories and count how many drowned features each story could fit."
+}

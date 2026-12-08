@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "evans-narrowing",
+  "title": "Online access and the narrowing of citation",
+  "threads": [
+    "V1",
+    "L3"
+  ],
+  "role": "supports",
+  "region": "global",
+  "era": "contemporary",
+  "medium": "digital",
+  "claim": "James Evans found in 2008 that as journals became available online, articles cited more recent work and concentrated their citations on fewer journals and articles.",
+  "bearing": "Evidence that a medium which makes everything searchable can still narrow what is used. The same could happen when search runs through a model.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "Later studies using other methods reported the opposite trend."
+  ],
+  "leads": [
+    {
+      "cite": "Evans, J. A., 'Electronic Publication and the Narrowing of Science and Scholarship', Science 321 (2008)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Larivière, V., Gingras, Y. and Archambault, É., 'The decline in the concentration of citations, 1900-2007', Journal of the American Society for Information Science and Technology 60 (2009)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Which result holds up, and does either tell us anything about model-mediated search?"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "hipparchus-schroeder-number",
+  "title": "Hipparchus and the number 103,049",
+  "threads": [
+    "L3"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "antiquity",
+  "medium": "manuscript",
+  "claim": "Plutarch reports that Hipparchus counted 103,049 compound propositions that can be formed from ten simple ones, and 310,952 with negation. The numbers were treated as meaningless until David Hough noticed in 1994 that 103,049 is the tenth little Schröder number, which counts the ways to bracket a string of ten items. The second figure is close to a related count.",
+  "bearing": "The only trace of what must have been a developed Greek enumerative combinatorics is one number in a dinner-table dialogue. It suggests how much can vanish without leaving even a title.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "The second number does not match the expected value exactly; the literature proposes a small slip in arithmetic or copying.",
+    "Inferring a whole field from one number is itself a claim to test."
+  ],
+  "leads": [
+    {
+      "cite": "Stanley, R. P., 'Hipparchus, Plutarch, Schröder, and Hough', American Mathematical Monthly 104 (1997)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Acerbi, F., 'On the Shoulders of Hipparchus: A Reappraisal of Ancient Greek Combinatorics', Archive for History of Exact Sciences 57 (2003)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Plutarch, Quaestiones convivales VIII.9 and De Stoicorum repugnantiis 29",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Which other ancient passages, read with this in mind, turn out to carry combinatorial results?"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "perennialism-critique",
+  "title": "The case against a common core",
+  "threads": [
+    "P5"
+  ],
+  "role": "cuts_against",
+  "region": "global",
+  "era": "contemporary",
+  "medium": "print",
+  "claim": "The idea that the world's contemplative traditions describe one underlying experience was popularised by Aldous Huxley in 1945. Steven Katz argued in 1978 that there is no unmediated experience to compare: what mystics report is shaped throughout by the concepts and expectations of their tradition, and apparent agreement comes from translating different terms into the same English words.",
+  "bearing": "The main scholarly objection to P5. It says that convergence may be produced by the person doing the comparing.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Katz's position has critics of its own, who point to reports of awareness without content across traditions."
+  ],
+  "leads": [
+    {
+      "cite": "Katz, S. T., 'Language, Epistemology, and Mysticism', in Mysticism and Philosophical Analysis (1978)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Huxley, A., The Perennial Philosophy (1945)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Forman, R. K. C. (ed.), The Problem of Pure Consciousness: Mysticism and Philosophy (1990)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Can the dispute be turned into a test, for instance by blind comparison of first-person reports?"
+  ]
+}

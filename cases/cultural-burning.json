@@ -1,0 +1,36 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "cultural-burning",
+  "title": "Indigenous fire management",
+  "threads": [
+    "L4",
+    "P2"
+  ],
+  "role": "supports",
+  "region": "southeast-asia-oceania",
+  "era": "deep-time",
+  "medium": "embodied",
+  "claim": "Aboriginal Australians and many peoples of western North America managed land with frequent low-intensity fire. Colonial governments suppressed the practice. Several historians and ecologists argue that this contributed to the build-up of fuel and to more severe fires, and land agencies have begun to bring the practice back.",
+  "bearing": "Working ecological knowledge was discarded because its holders were not regarded as having any. It also gives P2 a long-run case.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The extent and uniformity of burning before colonisation is debated, especially the continent-wide claim for Australia.",
+    "Recent fire severity has other causes too, including climate and land use."
+  ],
+  "leads": [
+    {
+      "cite": "Gammage, B., The Biggest Estate on Earth: How Aborigines Made Australia (2011)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Anderson, M. K., Tending the Wild: Native American Knowledge and the Management of California's Natural Resources (2005)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Where reintroduced, has cultural burning measurably changed fire outcomes?"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "greek-music-lost",
+  "title": "The lost music of Greek drama",
+  "threads": [
+    "L3",
+    "L5"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "antiquity",
+  "medium": "manuscript",
+  "claim": "Greek tragedy and lyric were sung and danced. A notation for pitch existed, but copies of the plays were made without it. About sixty fragments of notated ancient Greek music survive, almost none from classical drama, so the plays are known as words without their melodies or choreography.",
+  "bearing": "Performers carried the music and readers did not need it, so the written medium kept the part that suited it and dropped the rest.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "The count of fragments is approximate and grows with papyrus finds."
+  ],
+  "leads": [
+    {
+      "cite": "Pöhlmann, E. and West, M. L., Documents of Ancient Greek Music (2001)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "West, M. L., Ancient Greek Music (1992)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Which fragments are securely from tragedy, and of what date?"
+  ]
+}

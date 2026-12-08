@@ -1,0 +1,36 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "fogbank",
+  "title": "Fogbank: a warhead material the United States forgot how to make",
+  "threads": [
+    "L1"
+  ],
+  "role": "supports",
+  "region": "americas",
+  "era": "contemporary",
+  "medium": "embodied",
+  "claim": "Fogbank is a classified material used in the W76 warhead. It was made at the Y-12 plant in Oak Ridge from 1975 to 1989. When a life-extension programme needed more around 2000, the original facility was gone, few records of the process survived and most of the staff had left. Remanufacture took years, and early batches failed until it was found that the modern process removed an impurity the original process had left in, and that the impurity was essential.",
+  "bearing": "A documented, recent, well-funded programme lost a manufacturing capability within one working generation, and the missing element was something nobody had known to write down.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Dates, costs and the facility history are recalled, not checked.",
+    "The composition is classified; the account of the impurity comes from unclassified official summaries."
+  ],
+  "leads": [
+    {
+      "cite": "'Fogbank: Lost Knowledge Regained', Nuclear Weapons Journal, Los Alamos National Laboratory, Issue 2 (2009)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "US Government Accountability Office, report GAO-09-385 on the W76 and B61 life-extension programmes (March 2009)",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "How long was the delay and what did it cost?",
+    "Was the role of the impurity unknown to the original staff, or known and unrecorded?"
+  ]
+}

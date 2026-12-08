@@ -1,0 +1,42 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "roman-concrete",
+  "title": "Roman marine concrete",
+  "threads": [
+    "L1",
+    "L2"
+  ],
+  "role": "ambiguous",
+  "region": "europe",
+  "era": "antiquity",
+  "medium": "embodied",
+  "claim": "Roman harbour concrete made with volcanic ash and lime has survived two thousand years in seawater, where modern Portland-cement concrete typically degrades within decades. Proposed mechanisms include slow growth of aluminous tobermorite in seawater and, in a 2023 study, lime clasts left by mixing with quicklime, which reseal cracks.",
+  "bearing": "Usually told as a lost recipe, but Vitruvius and Pliny wrote the recipe down. What was missing was the reason it worked, so the case sits between L1 and L2.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "Survivorship: only the Roman structures that lasted are there to be seen.",
+    "Roman concrete was unreinforced and weak in tension, so it is not a general substitute for modern concrete.",
+    "The quicklime account is recent and has been questioned."
+  ],
+  "leads": [
+    {
+      "cite": "Seymour, L. M. et al., 'Hot mixing: Mechanistic insights into the durability of ancient Roman concrete', Science Advances 9 (2023)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Jackson, M. D. et al., 'Phillipsite and Al-tobermorite mineral cements produced through low-temperature water-rock reactions in Roman marine concrete', American Mineralogist 102 (2017)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Vitruvius, De architectura, Book II ch. 6 and Book V ch. 12",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "What fraction of Roman marine structures failed? Can the denominator be estimated at all?"
+  ]
+}

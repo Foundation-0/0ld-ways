@@ -1,0 +1,34 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "continental-drift",
+  "title": "Continental drift",
+  "threads": [
+    "L6"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "modern",
+  "medium": "print",
+  "claim": "Alfred Wegener proposed in 1912 that the continents had moved, citing matching coastlines, rock formations and fossils. Most geologists rejected the idea for half a century. It was accepted in the 1960s, when sea-floor spreading and palaeomagnetism provided a mechanism and independent measurements.",
+  "bearing": "Strong pattern evidence without a mechanism was not enough, and the delay ended when a mechanism and an instrument arrived together.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Wegener's proposed mechanism was wrong, and the critics were right to say so."
+  ],
+  "leads": [
+    {
+      "cite": "Wegener, A., Die Entstehung der Kontinente und Ozeane (1915)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Oreskes, N., The Rejection of Continental Drift: Theory and Method in American Earth Science (1999)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Why was the idea better received in the southern hemisphere and parts of Europe than in North America?"
+  ]
+}

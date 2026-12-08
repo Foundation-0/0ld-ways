@@ -1,0 +1,36 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "ibn-khaldun",
+  "title": "Ibn Khaldūn's Muqaddimah",
+  "threads": [
+    "L6",
+    "P2"
+  ],
+  "role": "supports",
+  "region": "west-asia-north-africa",
+  "era": "medieval",
+  "medium": "manuscript",
+  "claim": "In 1377 Ibn Khaldūn set out a general account of how dynasties rise through group solidarity among peoples on the margins, grow rich, lose that solidarity over about three or four generations and are replaced. The work was taken up in Europe after translations in the nineteenth century.",
+  "bearing": "An early general theory of social dynamics that later writers on the same question did not build on. Its content also feeds P2.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "Ottoman historians read and used it, so 'not built on' is a statement about Europe.",
+    "Mapping his term for group solidarity onto modern concepts risks reading them back into it."
+  ],
+  "leads": [
+    {
+      "cite": "Ibn Khaldūn, The Muqaddimah: An Introduction to History, trans. F. Rosenthal (1958)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Irwin, R., Ibn Khaldun: An Intellectual Biography (2018)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "How was the work used by Ottoman writers in the sixteenth and seventeenth centuries?"
+  ]
+}

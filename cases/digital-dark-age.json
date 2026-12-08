@@ -1,0 +1,40 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "digital-dark-age",
+  "title": "Digital decay: Domesday 1986 and the Apollo 11 tapes",
+  "threads": [
+    "L3",
+    "V1"
+  ],
+  "role": "supports",
+  "region": "global",
+  "era": "contemporary",
+  "medium": "digital",
+  "claim": "The BBC Domesday Project of 1986 stored a national survey on laserdiscs that were hard to read within about fifteen years, while the Domesday Book of 1086 remains legible. NASA's original slow-scan telemetry tapes of the Apollo 11 moonwalk were erased and reused, as an agency report concluded in 2009.",
+  "bearing": "The current change of medium is not safer than earlier ones. Digital formats need active migration, and neglect destroys faster than it did with paper.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "The Domesday discs were later recovered by emulation, so that half is a near miss."
+  ],
+  "leads": [
+    {
+      "cite": "NASA, 'The Apollo 11 Telemetry Data Recordings: A Final Report' (2009)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Kuny, T., 'A Digital Dark Ages? Challenges in the Preservation of Electronic Information', IFLA Council and General Conference (1997)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Darlington, J., Finney, A. and Pearce, A., 'Domesday Redux: The rescue of the BBC Domesday Project videodiscs', Ariadne 36 (2003)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "What is the measured rate of link rot in scholarly citations?"
+  ]
+}

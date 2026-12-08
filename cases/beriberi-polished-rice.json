@@ -1,0 +1,31 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "beriberi-polished-rice",
+  "title": "Beriberi and polished rice",
+  "threads": [
+    "L2",
+    "P4"
+  ],
+  "role": "supports",
+  "region": "east-asia",
+  "era": "modern",
+  "medium": "embodied",
+  "claim": "Steam-powered mills in the later nineteenth century made polished white rice cheap across East and South-East Asia. Beriberi became epidemic in navies, prisons and cities that depended on it. Takaki Kanehiro ended it in the Japanese navy in the 1880s by changing the ration, on a mistaken theory about protein. Christiaan Eijkman showed in the 1890s that chickens fed polished rice developed a similar disease and recovered on rice bran. Thiamine was isolated decades later.",
+  "bearing": "A third deficiency disease with the same shape as scurvy and pellagra: a look-alike substitute removed the active part of a food, and nobody held a reason that would have flagged it.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Dates are recalled.",
+    "Older ways of preparing rice were not held as health knowledge at all, which makes this a loss of something nobody knew they had."
+  ],
+  "leads": [
+    {
+      "cite": "Carpenter, K. J., Beriberi, White Rice, and Vitamin B: A Disease, a Cause, and a Cure (2000)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Did any contemporary source connect the new mills with the disease before Eijkman?"
+  ]
+}

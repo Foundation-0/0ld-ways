@@ -1,0 +1,31 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "folktale-phylogenetics",
+  "title": "Dating folktales by phylogenetics",
+  "threads": [
+    "L4",
+    "P5"
+  ],
+  "role": "ambiguous",
+  "region": "europe",
+  "era": "deep-time",
+  "medium": "oral",
+  "claim": "Da Silva and Tehrani applied phylogenetic methods to the distribution of folktale types among Indo-European-speaking populations and concluded that some tales, including 'The Smith and the Devil', go back to a common ancestor several thousand years old.",
+  "bearing": "A quantitative method for the depth of oral transmission, which L4 needs. It is ambiguous because the assumptions of the method are disputed.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "Tales spread between neighbours as well as down lineages, and the method has to separate the two.",
+    "Whether a tale type is recorded for a population depends on how thoroughly its folklore was collected."
+  ],
+  "leads": [
+    {
+      "cite": "Silva, S. G. da and Tehrani, J. J., 'Comparative phylogenetic analyses uncover the ancient roots of Indo-European folktales', Royal Society Open Science 3 (2016)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Has the method been validated on tales whose age is known independently?"
+  ]
+}

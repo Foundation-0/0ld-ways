@@ -1,0 +1,40 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "replicator-bayes-mwu",
+  "title": "Replicator dynamics, Bayesian updating and multiplicative weights",
+  "threads": [
+    "P3"
+  ],
+  "role": "supports",
+  "region": "global",
+  "era": "contemporary",
+  "medium": "print",
+  "claim": "The discrete replicator equation of evolutionary theory, Bayes' rule and the multiplicative-weights update of online learning have the same form: each weight is multiplied by a score and the weights are renormalised. With fitness read as likelihood, one step of selection is one Bayesian update.",
+  "bearing": "An exact identity across three fields, noted in print by several authors. It is the standard to which other claimed equivalences in P3 should be held.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "The identity is exact only in discrete time with no mutation and fixed fitness; frequency-dependent fitness and mutation have no direct Bayesian counterpart.",
+    "The survey of multiplicative weights itself documents repeated rediscovery, so the pattern is known."
+  ],
+  "leads": [
+    {
+      "cite": "Shalizi, C. R., 'Dynamics of Bayesian updating with dependent data and misspecified models', Electronic Journal of Statistics 3 (2009)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Harper, M., 'The replicator equation as an inference dynamic', arXiv (2009)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Arora, S., Hazan, E. and Kale, S., 'The Multiplicative Weights Update Method: A Meta-Algorithm and Applications', Theory of Computing 8 (2012)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Who first stated the identity, and in which field?"
+  ]
+}

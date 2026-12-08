@@ -1,0 +1,21 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-V1-01",
+  "thread": "V1",
+  "title": "A seed from another vantage would look different",
+  "statement": "The spread of the seed cases across regions, eras and media reflects where the seeding model's training text is thick, more than it reflects where knowledge has been lost or patterns missed.",
+  "prediction": "A second seed of similar size, assembled for the same thirteen threads from reference works that are not in English and without sight of this one, differs from it in regional and media shares by more than chance.",
+  "falsifier": "An independent seed from other-language sources has the same regional and media distribution as this one.",
+  "control": "The same thread definitions and schema for both seeds. The coverage tables in INDEX.md at the seed commit are the frozen baseline.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Graham et al. (2014) on the geography of Wikipedia",
+    "Amano et al. (2016) on language barriers in science"
+  ],
+  "cases": [
+    "english-language-barrier",
+    "wikipedia-geography"
+  ],
+  "first_probe": "Record the seed distribution from INDEX.md at the seed commit and name two reference works in other languages to seed from."
+}

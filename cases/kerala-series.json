@@ -1,0 +1,40 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "kerala-series",
+  "title": "The Kerala school's infinite series",
+  "threads": [
+    "L6"
+  ],
+  "role": "supports",
+  "region": "south-asia",
+  "era": "medieval",
+  "medium": "manuscript",
+  "claim": "Mādhava of Sangamagrāma, working in Kerala around 1400, and his successors found infinite series for the arctangent, sine and cosine, with correction terms, about two and a half centuries before the same series appear in the work of Gregory, Newton and Leibniz. The derivations are set out in the Yuktibhāṣā of about 1530. The work became known to European scholars through a paper by Charles Whish in the 1830s and had little effect then.",
+  "bearing": "A result at the foundation of analysis, reached early, written down with proofs, and without detectable influence on the later development.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Whether any of this reached Europe through Jesuit channels is a hypothesis without documentary support.",
+    "Calling it calculus imports later concepts; the texts work with series and limits of sums, not with a general theory."
+  ],
+  "leads": [
+    {
+      "cite": "Plofker, K., Mathematics in India (2009)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Whish, C. M., 'On the Hindu Quadrature of the Circle', Transactions of the Royal Asiatic Society 3 (1834)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Sarma, K. V. (ed. and trans.), Ganita-Yukti-Bhasa of Jyesthadeva (2008)",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Why did the work not spread within India beyond Kerala?"
+  ]
+}
