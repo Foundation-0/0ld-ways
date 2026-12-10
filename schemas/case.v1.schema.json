@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "oldways.case.v1",
+  "title": "0ld-ways case record",
+  "description": "One historical or scientific case that bears on a thread. The file name is <id>.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "id",
+    "title",
+    "threads",
+    "role",
+    "region",
+    "era",
+    "medium",
+    "claim",
+    "bearing",
+    "evidence_status",
+    "confidence",
+    "caveats",
+    "leads",
+    "open_questions"
+  ],
+  "properties": {
+    "schema": {
+      "const": "oldways.case.v1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "threads": {
+      "description": "Thread ids. The first is the primary thread; role is stated relative to it.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[LPV][0-9]+$"
+      }
+    },
+    "role": {
+      "description": "How the case bears on its primary thread.",
+      "enum": ["supports", "cuts_against", "ambiguous"]
+    },
+    "region": {
+      "description": "Where the knowledge was held or practised. A coarse instrument for the V1 skew audit.",
+      "enum": [
+        "europe",
+        "west-asia-north-africa",
+        "sub-saharan-africa",
+        "south-asia",
+        "east-asia",
+        "southeast-asia-oceania",
+        "americas",
+        "global"
+      ]
+    },
+    "era": {
+      "description": "When the knowledge was first held: deep-time (oral, claimed depth over 2,000 years), antiquity (to 500 CE), medieval (500-1500), early-modern (1500-1800), modern (1800-1950), contemporary (1950 on).",
+      "enum": ["deep-time", "antiquity", "medieval", "early-modern", "modern", "contemporary"]
+    },
+    "medium": {
+      "description": "How the knowledge was mainly carried before it was lost, ignored or recovered.",
+      "enum": ["oral", "embodied", "manuscript", "print", "digital", "artefact"]
+    },
+    "claim": {
+      "description": "What is asserted, worded so that a source can confirm or correct it.",
+      "type": "string",
+      "minLength": 1
+    },
+    "bearing": {
+      "description": "Why the case matters to its primary thread.",
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_status": {
+      "description": "See METHOD.md section 2.",
+      "enum": ["recalled", "sourced", "verified", "contested", "retracted"]
+    },
+    "confidence": {
+      "description": "The recorder's confidence that the claim as worded survives sourcing.",
+      "enum": ["high", "medium", "low"]
+    },
+    "caveats": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "leads": {
+      "description": "Sources to open. A lead is not a citation until checked is true and a locator is given.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["cite", "kind", "checked"],
+        "properties": {
+          "cite": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": ["primary", "scholarly", "popular"]
+          },
+          "checked": {
+            "type": "boolean"
+          },
+          "locator": {
+            "description": "Page, section, DOI or stable URL of the passage that was read.",
+            "type": "string",
+            "minLength": 1
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "open_questions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "corrections": {
+      "description": "What sourcing changed. Feeds hypothesis H-V1-02.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind", "was", "now", "audit"],
+        "properties": {
+          "kind": {
+            "enum": ["headline", "number", "date", "attribution", "other"]
+          },
+          "was": {
+            "type": "string",
+            "minLength": 1
+          },
+          "now": {
+            "type": "string",
+            "minLength": 1
+          },
+          "audit": {
+            "type": "string",
+            "pattern": "^AUDIT-[0-9]{3,}$"
+          }
+        }
+      }
+    },
+    "audit": {
+      "description": "Entries in verification/AUDIT_LOG.md that touched this case.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^AUDIT-[0-9]{3,}$"
+      }
+    }
+  }
+}

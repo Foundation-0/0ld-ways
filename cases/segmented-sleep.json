@@ -1,0 +1,45 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "segmented-sleep",
+  "title": "First sleep and second sleep",
+  "threads": [
+    "L5"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "early-modern",
+  "medium": "print",
+  "claim": "Roger Ekirch found several hundred references in European sources from before the industrial era to a 'first sleep' and a 'second sleep' separated by an hour or more of quiet waking, mentioned in passing as something everyone knew. The pattern faded from the record during the nineteenth century as artificial light spread. A laboratory study by Thomas Wehr found that people kept in long nights drifted into sleep in two parts.",
+  "bearing": "A universal daily habit left so little deliberate record that it was forgotten within a few generations and had to be rebuilt from asides in court depositions and diaries.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "Studies of present-day societies without electric light have found mostly unbroken sleep, so the pattern may belong to long winter nights at high latitude.",
+    "The sources are overwhelmingly western European."
+  ],
+  "leads": [
+    {
+      "cite": "Ekirch, A. R., 'Sleep We Have Lost: Pre-industrial Slumber in the British Isles', American Historical Review 106 (2001)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Ekirch, A. R., At Day's Close: Night in Times Past (2005)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Wehr, T. A., 'In short photoperiods, human sleep is biphasic', Journal of Sleep Research 1 (1992)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Yetish, G. et al., 'Natural Sleep and Its Seasonal Variations in Three Pre-industrial Societies', Current Biology 25 (2015)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Are there references to divided sleep in sources from outside Europe?"
+  ]
+}

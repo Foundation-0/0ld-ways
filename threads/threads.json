@@ -1,0 +1,96 @@
+{
+  "schema": "oldways.threads.v1",
+  "threads": [
+    {
+      "id": "L1",
+      "dir": "L1-hands",
+      "kind": "loss",
+      "title": "Knowledge that lived in hands",
+      "claim": "Working knowledge that was never fully written down disappears within a generation once practice stops."
+    },
+    {
+      "id": "L2",
+      "dir": "L2-reason-lost",
+      "kind": "loss",
+      "title": "Practice kept, reason lost",
+      "claim": "A practice held without a correct account of why it works is defenceless against a change that looks harmless."
+    },
+    {
+      "id": "L3",
+      "dir": "L3-medium-filter",
+      "kind": "loss",
+      "title": "Filtered at changes of medium",
+      "claim": "Each change of medium keeps only what that generation chose to carry across, and neglect destroys more than catastrophe."
+    },
+    {
+      "id": "L4",
+      "dir": "L4-dismissed-holders",
+      "kind": "loss",
+      "title": "Held by people who were conquered or dismissed",
+      "claim": "Knowledge is lost when its holders are destroyed, displaced or not believed."
+    },
+    {
+      "id": "L5",
+      "dir": "L5-too-obvious",
+      "kind": "loss",
+      "title": "Too obvious to write down",
+      "claim": "What everyone knows goes unrecorded, and each generation takes the world it inherits as normal."
+    },
+    {
+      "id": "L6",
+      "dir": "L6-too-early",
+      "kind": "loss",
+      "title": "Discovered before anyone could receive it",
+      "claim": "Correct results fail to spread when the receiving network is missing, so discovery is seldom the limiting step."
+    },
+    {
+      "id": "P1",
+      "dir": "P1-proxy-trap",
+      "kind": "pattern",
+      "title": "The proxy trap",
+      "claim": "Compress a system into a measure and optimise the measure, and you degrade whatever the measure left out."
+    },
+    {
+      "id": "P2",
+      "dir": "P2-suppressed-failure",
+      "kind": "pattern",
+      "title": "Suppressing small failures buys large ones",
+      "claim": "Systems that are prevented from failing in small ways store up the conditions for failing in large ones."
+    },
+    {
+      "id": "P3",
+      "dir": "P3-shared-grammar",
+      "kind": "pattern",
+      "title": "A shared grammar of adaptive systems",
+      "claim": "A small set of formal structures and trade-offs recurs across fields under different names."
+    },
+    {
+      "id": "P4",
+      "dir": "P4-efficacy-vs-explanation",
+      "kind": "pattern",
+      "title": "Efficacy and explanation are separable",
+      "claim": "Whether a traditional practice works and whether its stated reason is true are separate questions."
+    },
+    {
+      "id": "P5",
+      "dir": "P5-convergence",
+      "kind": "pattern",
+      "title": "Convergence as evidence",
+      "claim": "Agreement between traditions that developed apart is evidence, and the question is evidence of what."
+    },
+    {
+      "id": "P6",
+      "dir": "P6-unjoined-literature",
+      "kind": "pattern",
+      "title": "Answers already published but never joined",
+      "claim": "Valid conclusions sit in the literature in pieces that no one has read together."
+    },
+    {
+      "id": "V1",
+      "dir": "V1-vantage",
+      "kind": "vantage",
+      "title": "The vantage",
+      "claim": "The model that seeded this repository is itself a filter, weighted toward the written, digitised, recent and English."
+    }
+  ]
+}

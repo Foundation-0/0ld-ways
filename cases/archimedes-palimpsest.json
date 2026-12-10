@@ -1,0 +1,40 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "archimedes-palimpsest",
+  "title": "The Archimedes Palimpsest",
+  "threads": [
+    "L3",
+    "L6"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "antiquity",
+  "medium": "manuscript",
+  "claim": "A tenth-century Byzantine copy of works by Archimedes was scraped and overwritten as a prayer book in the thirteenth century. Johan Heiberg read the undertext in 1906 and found the Method of Mechanical Theorems, otherwise lost, in which Archimedes finds areas and volumes by balancing indefinitely thin slices. The manuscript is also the only source for the Stomachion and the only Greek text of On Floating Bodies.",
+  "bearing": "A method close to integration survived in one copy, through reuse of the parchment, and was unknown throughout the period in which the calculus was developed.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "How close the Method is to the later calculus is a question of interpretation; avoid reading the later idea back into it."
+  ],
+  "leads": [
+    {
+      "cite": "Netz, R., Noel, W., Tchernetska, N. and Wilson, N. (eds), The Archimedes Palimpsest (2011)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Heiberg, J. L., 'Eine neue Archimedeshandschrift', Hermes 42 (1907)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Netz, R. and Noel, W., The Archimedes Codex (2007)",
+      "kind": "popular",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Is there any trace of the Method's approach in Arabic or Latin transmission before 1906?"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "ebv-multiple-sclerosis",
+  "title": "Epstein-Barr virus and multiple sclerosis",
+  "threads": [
+    "P6"
+  ],
+  "role": "supports",
+  "region": "americas",
+  "era": "contemporary",
+  "medium": "digital",
+  "claim": "A link between Epstein-Barr virus and multiple sclerosis had been suspected for decades. In 2022 a study of stored blood samples from about ten million US military personnel showed that the risk of multiple sclerosis rose roughly thirty-fold after infection with the virus and not after infection with other viruses.",
+  "bearing": "The answer became visible only when records kept for another purpose were joined across twenty years. It suggests how much may be recoverable from data that already exist.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "The study shows that infection comes first and is close to necessary; it does not show the mechanism or why most infected people stay well."
+  ],
+  "leads": [
+    {
+      "cite": "Bjornevik, K. et al., 'Longitudinal analysis reveals high prevalence of Epstein-Barr virus associated with multiple sclerosis', Science 375 (2022)",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Which other long-suspected links could be settled from the same kind of repository?"
+  ]
+}

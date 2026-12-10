@@ -1,0 +1,30 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "babylonian-jupiter-trapezoid",
+  "title": "Babylonian trapezoids for Jupiter",
+  "threads": [
+    "L6",
+    "P6"
+  ],
+  "role": "supports",
+  "region": "west-asia-north-africa",
+  "era": "antiquity",
+  "medium": "artefact",
+  "claim": "Cuneiform tablets from Babylon dated between about 350 and 50 BCE compute the distance Jupiter moves along the ecliptic as the area of a trapezoid on a plot of velocity against time. The same idea appears in fourteenth-century Europe, in the work of the Oxford Calculators and Oresme.",
+  "bearing": "A method that was reached, lost and reached again fourteen centuries later, with no known connection.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "The tablets do not draw a graph; the trapezoid is described in words and numbers."
+  ],
+  "leads": [
+    {
+      "cite": "Ossendrijver, M., 'Ancient Babylonian astronomers calculated Jupiter's position from the area under a time-velocity graph', Science 351 (2016)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Is the method attested for any other planet or in any later tradition?"
+  ]
+}

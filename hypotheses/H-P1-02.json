@@ -1,0 +1,19 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-P1-02",
+  "thread": "P1",
+  "title": "The names were coined in isolation",
+  "statement": "The fields that named the proxy trap did so without drawing on one another.",
+  "prediction": "Among papers that use one of the names before 2010, few cite a source from another field's version.",
+  "falsifier": "Citation across the fields was common from the start.",
+  "control": "Compare with the rate of cross-citation between the same fields on a topic they are known to share.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Manheim and Garrabrant (2018) for the list of variants"
+  ],
+  "cases": [
+    "proxy-trap-names"
+  ],
+  "first_probe": "Pull the papers citing Goodhart (1975), Campbell (1979) and Kerr (1975) from an open citation index and count the overlap."
+}

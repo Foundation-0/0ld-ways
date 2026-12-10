@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "aviation-safety-reporting",
+  "title": "Commercial aviation and the reporting of small failures",
+  "threads": [
+    "P2"
+  ],
+  "role": "cuts_against",
+  "region": "global",
+  "era": "contemporary",
+  "medium": "print",
+  "claim": "The fatal accident rate in commercial aviation fell by orders of magnitude over the second half of the twentieth century. The industry did not tolerate small failures; it investigated accidents in public and, from the 1970s, collected confidential reports of near misses and acted on them.",
+  "bearing": "Separates two things P2 can blur: hiding or preventing small failures, and learning from them. Aviation drove small failures down and large ones fell too.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "Rates and dates are to be sourced.",
+    "Some argue that automation has created new rare failure modes, which would bring the case back toward P2."
+  ],
+  "leads": [
+    {
+      "cite": "Reason, J., Managing the Risks of Organizational Accidents (1997)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "NASA Aviation Safety Reporting System, programme briefing",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Which other industries copied the reporting system, and did their accident rates follow?"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "variolation-onesimus",
+  "title": "Variolation before Jenner",
+  "threads": [
+    "L4",
+    "P4"
+  ],
+  "role": "supports",
+  "region": "sub-saharan-africa",
+  "era": "early-modern",
+  "medium": "embodied",
+  "claim": "Deliberate infection with smallpox matter, to produce a mild case and lasting immunity, was practised in China, India, the Ottoman lands and parts of Africa before it was known in western Europe. In Boston, an enslaved West African man named Onesimus described the practice to Cotton Mather around 1716, and it was used in the epidemic of 1721. Mary Wortley Montagu brought the Ottoman practice to England in the same years. Jenner's vaccination came in 1796.",
+  "bearing": "An effective practice held by people whose testimony was discounted, and adopted against strong resistance. It also worked long before anyone could say why.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Dates and regions of early practice outside Europe vary a good deal between sources."
+  ],
+  "leads": [
+    {
+      "cite": "Mather, C., letter to the Royal Society on inoculation (1716)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Boylston, A., 'The origins of inoculation', Journal of the Royal Society of Medicine 105 (2012)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "What is the earliest secure evidence for the practice in West Africa?"
+  ]
+}

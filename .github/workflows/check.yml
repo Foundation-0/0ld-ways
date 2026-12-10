@@ -1,0 +1,54 @@
+name: Check registry
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Registry check and tests (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Check records and generated pages in three interpreter modes
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PYTHONDONTWRITEBYTECODE=1
+          TMP_DIR=$(mktemp -d)
+          trap 'rm -rf "$TMP_DIR"' EXIT
+          python3 -I -B tools/oldways.py check > "$TMP_DIR/out1.txt"
+          python3 -I -O -B tools/oldways.py check > "$TMP_DIR/out2.txt"
+          python3 -I -B -W error tools/oldways.py check > "$TMP_DIR/out3.txt"
+          test -s "$TMP_DIR/out1.txt"
+          cmp -s "$TMP_DIR/out1.txt" "$TMP_DIR/out2.txt"
+          cmp -s "$TMP_DIR/out1.txt" "$TMP_DIR/out3.txt"
+          cat "$TMP_DIR/out1.txt"
+
+      - name: Run the checker's tests in three interpreter modes
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PYTHONDONTWRITEBYTECODE=1
+          python3 -I -B tools/test_oldways.py
+          python3 -I -O -B tools/test_oldways.py
+          python3 -I -B -W error tools/test_oldways.py

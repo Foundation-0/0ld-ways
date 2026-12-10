@@ -1,0 +1,29 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-P2-01",
+  "thread": "P2",
+  "title": "Suppression backfires only when small failures do work",
+  "statement": "Preventing small failures produces larger ones when, and only when, the small failures were discharging something that accumulates (fuel, debt, exposed property, susceptible hosts) or supplying a signal the system needs to stay calibrated.",
+  "prediction": "Cases split cleanly: where a stock or signal can be identified, suppression is followed by larger failures; where neither exists, suppression simply reduces harm.",
+  "falsifier": "A well-documented case of amplification with no identifiable stock or signal, or of long suppression with a clear accumulating stock and no larger failure.",
+  "control": "Identify the stock or signal before looking at the outcome, and include cases of successful suppression.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Holling, C. S., 'Resilience and Stability of Ecological Systems', Annual Review of Ecology and Systematics 4 (1973)",
+    "Minsky (1986)",
+    "Perrow, C., Normal Accidents (1984)",
+    "Carlson, J. M. and Doyle, J., 'Highly optimized tolerance: A mechanism for power laws in designed systems', Physical Review E 60 (1999)",
+    "Taleb, N. N., Antifragile (2012)"
+  ],
+  "cases": [
+    "us-fire-suppression",
+    "minsky-instability",
+    "levee-effect",
+    "hygiene-hypothesis",
+    "urban-fire-codes",
+    "aviation-safety-reporting",
+    "cultural-burning"
+  ],
+  "first_probe": "Name the stock or signal for each seed case in one line, and say how it was measured."
+}

@@ -1,0 +1,44 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "stoicism-cbt",
+  "title": "From the Stoics to cognitive therapy",
+  "threads": [
+    "P5"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "antiquity",
+  "medium": "manuscript",
+  "claim": "Albert Ellis and Aaron Beck, who founded the two main forms of cognitive therapy in the 1950s and 1960s, both named Stoic philosophy as a source, and both quote the statement of Epictetus that people are disturbed not by things but by their judgements about things. Cognitive behavioural therapy is among the best-tested psychological treatments.",
+  "bearing": "An ancient claim about the mind that was carried forward explicitly and then survived controlled trials.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "This is direct descent, not independent convergence. It shows that an old claim can be right, not that agreement between traditions is evidence."
+  ],
+  "leads": [
+    {
+      "cite": "Ellis, A., Reason and Emotion in Psychotherapy (1962)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Beck, A. T., Rush, A. J., Shaw, B. F. and Emery, G., Cognitive Therapy of Depression (1979)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Robertson, D., The Philosophy of Cognitive-Behavioural Therapy: Stoic Philosophy as Rational and Cognitive Psychotherapy (2010)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Epictetus, Enchiridion 5",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Which specific Stoic exercises have been tested as such?"
+  ]
+}

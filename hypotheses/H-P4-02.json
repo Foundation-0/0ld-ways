@@ -1,0 +1,24 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-P4-02",
+  "thread": "P4",
+  "title": "The base rate for old remedies is low",
+  "statement": "A remedy chosen at random from a pre-modern medical text is unlikely to do better than a control, so the celebrated successes are a small selected minority.",
+  "prediction": "When every remedy for a given complaint in one source is tested, the fraction showing activity is well under a quarter.",
+  "falsifier": "A complete, pre-specified test of one source in which a quarter or more of the remedies show real activity.",
+  "control": "All recipes for the complaint in the chosen source, fixed before testing, with no selection by plausibility.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "screening totals from the 1970s Chinese antimalarial programme",
+    "Harrison et al. (2015)",
+    "Connelly, E. et al., 'Datamining a Medieval Medical Text Reveals Patterns in Ingredient Choice That Reflect Biological Activity against Infectious Agents', mBio 11 (2020)"
+  ],
+  "cases": [
+    "bald-leechbook-eyesalve",
+    "artemisinin-ge-hong",
+    "bloodletting",
+    "mercury-medicine"
+  ],
+  "first_probe": "Find the screening totals for the Chinese antimalarial programme."
+}

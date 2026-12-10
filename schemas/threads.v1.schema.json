@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "oldways.threads.v1",
+  "title": "0ld-ways thread manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "threads"],
+  "properties": {
+    "schema": {
+      "const": "oldways.threads.v1"
+    },
+    "threads": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "dir", "kind", "title", "claim"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[LPV][0-9]+$"
+          },
+          "dir": {
+            "type": "string",
+            "pattern": "^[LPV][0-9]+(-[a-z0-9]+)+$"
+          },
+          "kind": {
+            "enum": ["loss", "pattern", "vantage"]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "claim": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

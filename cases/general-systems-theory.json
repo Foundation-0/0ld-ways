@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "general-systems-theory",
+  "title": "General systems theory and the promise of one grammar",
+  "threads": [
+    "P3"
+  ],
+  "role": "cuts_against",
+  "region": "global",
+  "era": "contemporary",
+  "medium": "print",
+  "claim": "From the 1950s Ludwig von Bertalanffy and others proposed a general theory of systems that would state laws common to organisms, machines and societies. A society and a literature formed around the programme. Critics have argued that it produced a shared vocabulary and few results that any of the contributing fields needed.",
+  "bearing": "The direct precedent for P3, and by most accounts a disappointing one. P3 has to say what it would do differently, and the answer on offer is to demand explicit maps.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "That the programme failed is a judgement, and its defenders point to descendants such as systems biology and control theory.",
+    "The same charge is made against parts of cybernetics and complexity science."
+  ],
+  "leads": [
+    {
+      "cite": "Bertalanffy, L. von, General System Theory: Foundations, Development, Applications (1968)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Berlinski, D., On Systems Analysis: An Essay Concerning the Limitations of Some Mathematical Methods in the Social, Political, and Biological Sciences (1976)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Which results, if any, were first obtained by the general theory and then used in a particular field?"
+  ]
+}

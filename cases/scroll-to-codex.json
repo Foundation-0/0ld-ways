@@ -1,0 +1,34 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "scroll-to-codex",
+  "title": "The roll-to-codex transition as a filter",
+  "threads": [
+    "L3"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "antiquity",
+  "medium": "manuscript",
+  "claim": "Between about the second and fourth centuries CE the book in the Roman world changed from the papyrus roll to the codex. Works that were not recopied into the new format mostly ceased to exist. A second filter operated in ninth-century Byzantium, when texts were transliterated from majuscule into minuscule script.",
+  "bearing": "The general mechanism behind L3: at each change of format the cost of carrying a text forward must be paid again, and what a generation declines to pay for is lost.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The loss due to the change of format is hard to separate from the general decline of copying in the same centuries."
+  ],
+  "leads": [
+    {
+      "cite": "Reynolds, L. D. and Wilson, N. G., Scribes and Scholars (4th ed., 2013)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Roberts, C. H. and Skeat, T. C., The Birth of the Codex (1983)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Can the filter be measured, for instance from authors cited in the second century who are absent from later book lists?"
+  ]
+}

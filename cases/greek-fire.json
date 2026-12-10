@@ -1,0 +1,39 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "greek-fire",
+  "title": "Byzantine liquid fire",
+  "threads": [
+    "L1"
+  ],
+  "role": "ambiguous",
+  "region": "europe",
+  "era": "medieval",
+  "medium": "embodied",
+  "claim": "The Byzantine navy used a pressurised incendiary weapon from the seventh century. Its composition and operation were closely held and no full description survives. Reconstructions by John Haldon and colleagues produced a working weapon from heated crude oil projected through a siphon pump.",
+  "bearing": "A secret that was lost on purpose, by restricting who knew it. The reconstruction suggests that what was lost was a system and its handling, not a magic ingredient.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "Whether the knowledge was lost within Byzantium or simply fell out of use needs checking."
+  ],
+  "leads": [
+    {
+      "cite": "Haldon, J., ''Greek fire' revisited: recent and current research', in Byzantine Style, Religion and Civilization (2006)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Constantine VII Porphyrogennetos, De administrando imperio, ch. 13",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Partington, J. R., A History of Greek Fire and Gunpowder (1960)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "When is the weapon last attested in use?"
+  ]
+}

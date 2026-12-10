@@ -1,0 +1,30 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "mercury-medicine",
+  "title": "Mercury as medicine",
+  "threads": [
+    "P4",
+    "P5"
+  ],
+  "role": "cuts_against",
+  "region": "east-asia",
+  "era": "antiquity",
+  "medium": "embodied",
+  "claim": "Mercury compounds were taken as medicine and as elixirs of long life in China for many centuries, and several emperors are thought to have died of elixir poisoning. In Europe and America, mercury salts were a routine treatment for syphilis and much else into the early twentieth century.",
+  "bearing": "A second harmful tradition, held in two medical cultures. It also bears on P5: traditions can converge on an error.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "Which emperors died of elixirs is a matter of historical inference."
+  ],
+  "leads": [
+    {
+      "cite": "Needham, J., Science and Civilisation in China, vol. 5 part 2 (1974)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Was the Chinese and European use of mercury independent, or linked through Arabic alchemy?"
+  ]
+}

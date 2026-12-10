@@ -1,0 +1,30 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "tainter-collapse",
+  "title": "Tainter on the collapse of complex societies",
+  "threads": [
+    "P2"
+  ],
+  "role": "supports",
+  "region": "global",
+  "era": "antiquity",
+  "medium": "print",
+  "claim": "Joseph Tainter argued in 1988 that societies solve problems by adding complexity, that each addition yields less than the last, and that a society deep into diminishing returns has no reserve left when a shock arrives. He applied the argument to the western Roman empire, the lowland Maya and Chaco Canyon.",
+  "bearing": "The version of the trade between efficiency and resilience at the scale of a civilisation.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The theory is broad enough to fit many histories, which makes it hard to test.",
+    "Specialists dispute its fit to each of the three cases."
+  ],
+  "leads": [
+    {
+      "cite": "Tainter, J. A., The Collapse of Complex Societies (1988)",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "What would a society on the rising part of the curve look like in the same data?"
+  ]
+}

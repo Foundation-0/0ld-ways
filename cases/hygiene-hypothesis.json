@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "hygiene-hypothesis",
+  "title": "The hygiene hypothesis",
+  "threads": [
+    "P2"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "contemporary",
+  "medium": "print",
+  "claim": "David Strachan reported in 1989 that children with more older siblings had less hay fever, and proposed that early infections protect against allergy. Later versions hold that reduced early contact with a range of microbes and parasites leaves the immune system poorly regulated, and link this to the rise of allergic and autoimmune disease in rich countries.",
+  "bearing": "A candidate P2 case in which the small events removed were a training signal instead of a stock.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The original version, based on infections, has been substantially revised.",
+    "The evidence is largely observational."
+  ],
+  "leads": [
+    {
+      "cite": "Strachan, D. P., 'Hay fever, hygiene, and household size', BMJ 299 (1989)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Rook, G. A. W., 'Hygiene hypothesis and autoimmune diseases', Clinical Reviews in Allergy and Immunology 42 (2012)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Which interventions that restore exposure have been tested in trials, and with what result?"
+  ]
+}

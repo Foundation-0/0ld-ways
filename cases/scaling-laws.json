@@ -1,0 +1,40 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "scaling-laws",
+  "title": "Scaling laws in organisms and cities",
+  "threads": [
+    "P3"
+  ],
+  "role": "ambiguous",
+  "region": "global",
+  "era": "modern",
+  "medium": "print",
+  "claim": "Metabolic rate rises with body mass to a power of about three quarters across a very wide range of animals. West, Brown and Enquist derived that exponent from the geometry of branching supply networks. Bettencourt and colleagues reported that in cities, infrastructure grows more slowly than population and social and economic outputs grow faster, with an exponent near 1.15.",
+  "bearing": "A claimed common grammar across biology and cities that comes with numbers, so it can be tested, and has been disputed on exactly those numbers.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "Both the three-quarters exponent and its derivation are contested.",
+    "Urban exponents depend on how the boundary of a city is drawn."
+  ],
+  "leads": [
+    {
+      "cite": "West, G. B., Brown, J. H. and Enquist, B. J., 'A General Model for the Origin of Allometric Scaling Laws in Biology', Science 276 (1997)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Bettencourt, L. M. A. et al., 'Growth, innovation, scaling, and the pace of life in cities', PNAS 104 (2007)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Arcaute, E. et al., 'Constructing cities, deconstructing scaling laws', Journal of the Royal Society Interface 12 (2015)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Is there a shared derivation for the biological and urban exponents, or only a shared style of argument?"
+  ]
+}

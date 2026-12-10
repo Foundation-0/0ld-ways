@@ -1,0 +1,23 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-L1-01",
+  "thread": "L1",
+  "title": "Capability decays within a career once production stops",
+  "statement": "When production of a complex artefact stops, the ability to make it again decays over roughly one working career, and the quality of the surviving documentation does little to slow this.",
+  "prediction": "Across restart programmes, the overrun in cost and schedule rises with the length of the production gap and is at most weakly related to how complete the documentation was.",
+  "falsifier": "Restarts after gaps of thirty years or more that met their original cost and schedule from documents alone, or a clear relation between completeness of documentation and success of the restart once gap length is held fixed.",
+  "control": "Fix the list of restart programmes by a stated rule before collecting outcomes, and include restarts that went well.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Collins (1974, 1985) on tacit knowledge",
+    "MacKenzie, D. and Spinardi, G., 'Tacit Knowledge, Weapons Design, and the Uninvention of Nuclear Weapons', American Journal of Sociology 101 (1995)",
+    "the literature on organisational forgetting and learning curves (Argote; Benkard)"
+  ],
+  "cases": [
+    "fogbank",
+    "saturn-f1-engine",
+    "collins-tea-laser"
+  ],
+  "first_probe": "List fifteen or more restart programmes (weapons, launch vehicles, reactors, shipbuilding, large optics) with gap length, state of documentation and overrun."
+}

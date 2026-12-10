@@ -1,0 +1,30 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "imagenet-generalization",
+  "title": "ImageNet and the overfitting that did not happen",
+  "threads": [
+    "P1"
+  ],
+  "role": "cuts_against",
+  "region": "global",
+  "era": "contemporary",
+  "medium": "digital",
+  "claim": "A decade of machine-learning research tuned models against the same ImageNet test set. In 2019 Recht and colleagues built a fresh test set by the original procedure. Accuracy fell by a roughly constant margin across models, but the ranking of the models was almost unchanged, and the newest models still did best.",
+  "bearing": "Heavy optimisation of a proxy that did not destroy the thing measured. P1 needs to say why this case differs from forestry or CAST.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "The drop in accuracy is itself unexplained and may reflect a subtle shift in the data.",
+    "Later work suggests that benchmark gains transfer less well to very different data."
+  ],
+  "leads": [
+    {
+      "cite": "Recht, B., Roelofs, R., Schmidt, L. and Shankar, V., 'Do ImageNet Classifiers Generalize to ImageNet?', International Conference on Machine Learning (2019)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Does the same hold for benchmarks where the test set is small or the task is easier to game?"
+  ]
+}

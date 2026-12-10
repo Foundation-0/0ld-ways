@@ -1,0 +1,34 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "hamlets-mill",
+  "title": "Hamlet's Mill: myth as encoded astronomy",
+  "threads": [
+    "L4"
+  ],
+  "role": "cuts_against",
+  "region": "global",
+  "era": "deep-time",
+  "medium": "oral",
+  "claim": "De Santillana and von Dechend argued in 1969 that myths across the world encode knowledge of the precession of the equinoxes, held by a lost archaic science. Specialists in the mythologies concerned and in the history of astronomy have largely rejected the argument as pattern-matching that cannot be tested.",
+  "bearing": "The standing warning for L4 and for this whole repository: with enough myths and enough freedom of interpretation, any pattern can be found.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Rejection of this book does not settle whether particular myths record particular events."
+  ],
+  "leads": [
+    {
+      "cite": "Santillana, G. de and Dechend, H. von, Hamlet's Mill: An Essay on Myth and the Frame of Time (1969)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Leach, E., review of Hamlet's Mill, New York Review of Books (1970)",
+      "kind": "popular",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "What separates the geomyth cases that survive scrutiny from this one? State it as a rule."
+  ]
+}

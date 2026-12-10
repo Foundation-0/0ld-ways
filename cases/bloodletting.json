@@ -1,0 +1,34 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "bloodletting",
+  "title": "Two thousand years of bloodletting",
+  "threads": [
+    "P4"
+  ],
+  "role": "cuts_against",
+  "region": "europe",
+  "era": "antiquity",
+  "medium": "embodied",
+  "claim": "Bloodletting was a standard treatment for a wide range of illnesses in Greek, Roman, Islamic and European medicine from antiquity into the nineteenth century. The numerical comparisons of Pierre Louis in the 1830s found no benefit in pneumonia, and the practice was abandoned for all but a few specific conditions.",
+  "bearing": "A long-lived, widely transmitted practice that did harm. Persistence is not evidence of efficacy, and any claim that tradition tracks what works has to account for this.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "It remains a valid treatment for a few conditions, such as iron overload."
+  ],
+  "leads": [
+    {
+      "cite": "Louis, P. C. A., Recherches sur les effets de la saignée dans quelques maladies inflammatoires (1835)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Morabia, A., 'P. C. A. Louis and the birth of clinical epidemiology', Journal of Clinical Epidemiology 49 (1996)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Why did a harmful practice survive selection for so long? What does that imply about when cultural selection works?"
+  ]
+}

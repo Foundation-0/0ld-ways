@@ -1,0 +1,39 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "swanson-fish-oil-raynaud",
+  "title": "Swanson's undiscovered public knowledge",
+  "threads": [
+    "P6"
+  ],
+  "role": "supports",
+  "region": "americas",
+  "era": "contemporary",
+  "medium": "print",
+  "claim": "In 1986 the information scientist Don Swanson noticed that one set of papers reported that dietary fish oil lowers blood viscosity and platelet aggregation, and that a separate set reported that those factors are raised in Raynaud's syndrome. No paper connected the two. He proposed fish oil as a treatment, and a clinical trial later reported benefit. He repeated the exercise for magnesium and migraine.",
+  "bearing": "Direct proof that a valid finding can sit in the published literature in two halves that nobody has read together.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Two successes chosen by their discoverer are not a hit rate."
+  ],
+  "leads": [
+    {
+      "cite": "Swanson, D. R., 'Fish oil, Raynaud's syndrome, and undiscovered public knowledge', Perspectives in Biology and Medicine 30 (1986)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Swanson, D. R., 'Migraine and magnesium: eleven neglected connections', Perspectives in Biology and Medicine 31 (1988)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "DiGiacomo, R. A., Kremer, J. M. and Shah, D. M., 'Fish-oil dietary supplementation in patients with Raynaud's phenomenon: a double-blind, controlled, prospective study', American Journal of Medicine 86 (1989)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "How many hypotheses did Swanson publish in all, and how many were tested?"
+  ]
+}

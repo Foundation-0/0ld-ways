@@ -1,0 +1,34 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "surgical-checklist",
+  "title": "The surgical safety checklist",
+  "threads": [
+    "P1"
+  ],
+  "role": "ambiguous",
+  "region": "global",
+  "era": "contemporary",
+  "medium": "print",
+  "claim": "A World Health Organization surgical checklist cut deaths and complications substantially in an eight-hospital study published in 2009. When the province of Ontario required hospitals to adopt checklists, a study of the mandate found no significant change in mortality or complications.",
+  "bearing": "The same measure worked when adopted by teams who wanted it and did nothing when compliance became the target. It supports P1 and limits it in one case.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The design and statistical power of the Ontario study have been criticised."
+  ],
+  "leads": [
+    {
+      "cite": "Haynes, A. B. et al., 'A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population', New England Journal of Medicine 360 (2009)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Urbach, D. R. et al., 'Introduction of Surgical Safety Checklists in Ontario, Canada', New England Journal of Medicine 370 (2014)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Are there mandated roll-outs elsewhere that did show the original effect?"
+  ]
+}

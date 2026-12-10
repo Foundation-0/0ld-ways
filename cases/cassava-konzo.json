@@ -1,0 +1,36 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "cassava-konzo",
+  "title": "Cassava processing and konzo",
+  "threads": [
+    "P4",
+    "L2"
+  ],
+  "role": "supports",
+  "region": "americas",
+  "era": "deep-time",
+  "medium": "embodied",
+  "claim": "Bitter cassava contains compounds that release cyanide. Amazonian peoples process it over several days by grating, washing, pressing and heating, which removes most of it. Cassava was taken to Africa in the sixteenth and seventeenth centuries. Where processing is shortened, typically under drought or war, outbreaks of konzo, a permanent paralysis, occur.",
+  "bearing": "Each step of the traditional process looks unnecessary, because the harm from skipping it appears slowly. Individual trial and error would not arrive at it.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "Konzo is linked to shortened processing under hardship, not simply to missing knowledge.",
+    "The argument that the steps look unnecessary is Henrich's interpretation."
+  ],
+  "leads": [
+    {
+      "cite": "Henrich, J., The Secret of Our Success (2016), ch. 7",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Tylleskär, T. et al., 'Cassava cyanogens and konzo, an upper motoneuron disease found in Africa', The Lancet 339 (1992)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Which processing methods did reach Africa with the crop, and how do they compare?"
+  ]
+}

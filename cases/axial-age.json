@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "axial-age",
+  "title": "The Axial Age",
+  "threads": [
+    "P5"
+  ],
+  "role": "ambiguous",
+  "region": "global",
+  "era": "antiquity",
+  "medium": "manuscript",
+  "claim": "Karl Jaspers proposed in 1949 that between about 800 and 200 BCE, Greece, Israel, Iran, India and China independently produced reflective, universalising systems of thought. A quantitative study using the Seshat database of historical societies did not find the proposed traits clustering in that period or in those regions.",
+  "bearing": "The largest claimed convergence in intellectual history, and a test of whether such a claim survives being turned into data.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The Seshat result is recalled in outline only.",
+    "The independence of the five regions is assumed, not shown."
+  ],
+  "leads": [
+    {
+      "cite": "Jaspers, K., Vom Ursprung und Ziel der Geschichte (1949)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Mullins, D. A. et al., 'A Systematic Assessment of “Axial Age” Proposals Using Global Comparative Historical Evidence', American Sociological Review 83 (2018)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Which of the proposed traits were coded, and how?"
+  ]
+}

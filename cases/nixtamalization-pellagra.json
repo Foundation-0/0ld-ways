@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "nixtamalization-pellagra",
+  "title": "Maize without lime: pellagra",
+  "threads": [
+    "P4",
+    "L2"
+  ],
+  "role": "supports",
+  "region": "americas",
+  "era": "antiquity",
+  "medium": "embodied",
+  "claim": "Peoples of Mesoamerica cooked maize in alkaline water, with lime or wood ash, before grinding it. The treatment makes the niacin in maize available. Maize was taken to Europe, Africa and the southern United States without the practice, and populations that came to depend on it suffered pellagra for some two centuries. The dietary cause was shown in the 1910s and niacin was identified in 1937.",
+  "bearing": "The practice carried a solution to a problem its users never had to name, so it was not recognised as knowledge when the crop was taken up elsewhere.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "The reasons given for alkali cooking where it was practised (taste, texture, ease of grinding) need sourcing before the gap between reason and effect is claimed."
+  ],
+  "leads": [
+    {
+      "cite": "Katz, S. H., Hediger, M. L. and Valleroy, L. A., 'Traditional Maize Processing Techniques in the New World', Science 184 (1974)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Goldberger, J., Waring, C. H. and Willets, D. G., 'The prevention of pellagra: a test of diet among institutional inmates', Public Health Reports 30 (1915)",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "What reasons do early colonial sources record for the practice?"
+  ]
+}

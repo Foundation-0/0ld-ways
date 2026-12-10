@@ -1,0 +1,27 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-P1-01",
+  "thread": "P1",
+  "title": "Three factors decide when a proxy fails",
+  "statement": "Optimising a proxy damages the target in proportion to three things: how hard the proxy is pushed, how much of the target it leaves out, and how freely the measured system can change in response. Where any of the three is small, the proxy holds.",
+  "prediction": "Rating documented cases on the three factors separates the failures from the successes better than chance, and the cases recorded here as cutting against P1 score low on at least one.",
+  "falsifier": "Failures and successes cannot be told apart on the three factors, or clear failures occur with all three low.",
+  "control": "Cases rated by someone who does not know the outcome; the list of cases includes successes chosen by a stated rule.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Manheim and Garrabrant (2018)",
+    "Campbell (1979)",
+    "Strathern, M., ''Improving ratings': audit in the British University system', European Review 5 (1997)",
+    "Scott (1998)",
+    "Muller, J. Z., The Tyranny of Metrics (2018)"
+  ],
+  "cases": [
+    "prussian-scientific-forestry",
+    "cast-trial",
+    "imagenet-generalization",
+    "surgical-checklist",
+    "proxy-trap-names"
+  ],
+  "first_probe": "Define the three ratings and apply them blind to the six seed cases."
+}

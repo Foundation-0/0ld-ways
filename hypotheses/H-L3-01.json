@@ -1,0 +1,20 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-L3-01",
+  "thread": "L3",
+  "title": "Selection for teaching narrows what survives more than chance does",
+  "statement": "At a change of medium, the texts chosen for copying because they were taught are less varied in kind than a random sample of the same literature would be.",
+  "prediction": "The plays of Euripides that survive through the alphabetic volume differ in genre and tone from the select plays more than a random split would, and include kinds absent from the selection.",
+  "falsifier": "The two groups do not differ beyond what random assignment of the surviving plays produces.",
+  "control": "A permutation test over the surviving plays, on features coded before the groups are compared. The alphabetic group is the chance sample.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Zuntz (1965) and earlier classical scholarship on the alphabetic plays; the observation is standard, a quantitative test may not be"
+  ],
+  "cases": [
+    "greek-tragedy-survival",
+    "scroll-to-codex"
+  ],
+  "first_probe": "Fix the two lists of plays from a standard reference and choose the features to code."
+}

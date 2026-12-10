@@ -1,0 +1,25 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-P6-01",
+  "thread": "P6",
+  "title": "Unjoined findings can still be found",
+  "statement": "Pairs of published findings that jointly imply an untested conclusion remain common, and a search confined to earlier literature finds them at a rate above a baseline of simple co-occurrence.",
+  "prediction": "Links proposed from literature up to a cut-off year appear as direct findings in later literature more often than links proposed by co-occurrence alone.",
+  "falsifier": "No advantage over the co-occurrence baseline on a test sliced by time.",
+  "control": "Strict time slicing; method and baseline scored on the same later literature.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Swanson (1986)",
+    "Smalheiser (2012)",
+    "Henry and McInnes (2017)",
+    "Yetisgen-Yildiz, M. and Pratt, W., 'A new evaluation methodology for literature-based discovery systems', Journal of Biomedical Informatics 42 (2009)"
+  ],
+  "cases": [
+    "swanson-fish-oil-raynaud",
+    "lbd-evaluation",
+    "ebv-multiple-sclerosis",
+    "shingles-vaccine-dementia"
+  ],
+  "first_probe": "Compile the list of literature-based hypotheses later confirmed by experiment. The length of that list is the first data point."
+}

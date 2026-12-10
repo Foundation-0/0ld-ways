@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "ibn-al-nafis-pulmonary",
+  "title": "Ibn al-Nafīs and the pulmonary circulation",
+  "threads": [
+    "L6"
+  ],
+  "role": "supports",
+  "region": "west-asia-north-africa",
+  "era": "medieval",
+  "medium": "manuscript",
+  "claim": "Ibn al-Nafīs, writing in the thirteenth century, denied that blood passes through the wall between the ventricles of the heart and stated that it goes from the right ventricle through the lungs to the left. The passage came to modern attention in 1924, when a manuscript was studied in Berlin. European accounts of the pulmonary transit date from the sixteenth century.",
+  "bearing": "A correct anatomical claim sat in manuscript for nearly seven centuries.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Whether sixteenth-century European anatomists knew his text through a Latin translation is debated.",
+    "His case was argued from anatomy; how much dissection lay behind it is uncertain."
+  ],
+  "leads": [
+    {
+      "cite": "Meyerhof, M., 'Ibn An-Nafîs (XIIIth cent.) and His Theory of the Lesser Circulation', Isis 23 (1935)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Ibn al-Nafīs, Sharḥ tashrīḥ al-Qānūn (Commentary on the Anatomy of the Canon), c. 1242",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Was the passage cited by later physicians writing in Arabic?"
+  ]
+}

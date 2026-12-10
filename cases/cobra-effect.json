@@ -1,0 +1,34 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "cobra-effect",
+  "title": "The cobra effect",
+  "threads": [
+    "P1"
+  ],
+  "role": "ambiguous",
+  "region": "south-asia",
+  "era": "modern",
+  "medium": "oral",
+  "claim": "The story goes that the colonial government in Delhi paid a bounty for dead cobras, people bred cobras to collect it, and when the bounty ended the snakes were released. No contemporary source for the Delhi story is known. A similar episode with rats in French colonial Hanoi in 1902 is documented.",
+  "bearing": "The best-known illustration of P1 may be folklore. A thread about fooling oneself with proxies should not rest on an unverified anecdote.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The absence of a source is recalled, not established by search."
+  ],
+  "leads": [
+    {
+      "cite": "Vann, M. G., 'Of Rats, Rice, and Race: The Great Hanoi Rat Massacre, an Episode in French Colonial History', French Colonial History 4 (2003)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Siebert, H., Der Kobra-Effekt: Wie man Irrwege der Wirtschaftspolitik vermeidet (2001)",
+      "kind": "popular",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "What is the earliest printed version of the Delhi story?"
+  ]
+}

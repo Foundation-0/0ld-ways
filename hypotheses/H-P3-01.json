@@ -1,0 +1,27 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-P3-01",
+  "thread": "P3",
+  "title": "Most claimed equivalences are analogies",
+  "statement": "Of the pairs of models commonly said to be 'the same thing' across fields, only a minority are identical under an explicit map. The rest share vocabulary or shape.",
+  "prediction": "When each claimed equivalence is written as a map that must carry one model's equations to the other's, fewer than half succeed without added assumptions.",
+  "falsifier": "Most claimed equivalences turn out to be exact.",
+  "control": "Take the list of claims from published sources that assert them, not from this repository, and record either the map or the point at which it fails.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Kschischang, Frey and Loeliger (2001)",
+    "Arora, Hazan and Kale (2012)",
+    "Bertalanffy, L. von, General System Theory (1968), as the cautionary precedent",
+    "work on applied category theory (Baez and collaborators)"
+  ],
+  "cases": [
+    "replicator-bayes-mwu",
+    "sum-product-family",
+    "ridge-tikhonov-family",
+    "ising-hopfield-schelling",
+    "scaling-laws",
+    "general-systems-theory"
+  ],
+  "first_probe": "Write the replicator-Bayes map and the Schelling-Ising map side by side and record where the second needs extra assumptions."
+}

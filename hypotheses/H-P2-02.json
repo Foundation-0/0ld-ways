@@ -1,0 +1,25 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-P2-02",
+  "thread": "P2",
+  "title": "Slack falls before collapse",
+  "statement": "Organisations and states lose measurable reserve capacity in the period before they fail, as they trade it for output.",
+  "prediction": "In cases with records, indicators of reserve (grain stores, fiscal surplus, spare labour, redundancy) decline over the generations before a collapse, and do not decline before comparable periods that did not end in collapse.",
+  "falsifier": "No difference in reserve indicators between periods before a collapse and matched periods without one.",
+  "control": "Matched periods from the same polities that did not end in collapse.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Tainter (1988)",
+    "Turchin, P. and Nefedov, S. A., Secular Cycles (2009)",
+    "Scheffer, M. et al., 'Early-warning signals for critical transitions', Nature 461 (2009)",
+    "Ibn Khaldūn, Muqaddimah"
+  ],
+  "cases": [
+    "tainter-collapse",
+    "ibn-khaldun",
+    "irish-potato-famine"
+  ],
+  "first_probe": "Check whether the Seshat databank carries any usable indicator of reserve.",
+  "notes": "Hard to put into practice. Kept because the origin answer made the claim, and it should be tested or withdrawn."
+}

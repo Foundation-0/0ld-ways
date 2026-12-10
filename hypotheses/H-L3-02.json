@@ -1,0 +1,23 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-L3-02",
+  "thread": "L3",
+  "title": "Loss is mostly neglect, not catastrophe",
+  "statement": "For texts whose disappearance can be dated at all, most dropped out through not being recopied, not through a destructive event.",
+  "prediction": "In a sample of lost ancient works with a last attestation, the last attestations spread across centuries and do not cluster on the dates of recorded destructions.",
+  "falsifier": "Last attestations cluster significantly around recorded destructions.",
+  "control": "Compare with the spread of last attestations expected from the number of surviving sources per century.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Bagnall (2002) on Alexandria",
+    "Kestemont, M. et al., 'Forgotten books: The application of unseen species models to the survival of culture', Science 375 (2022)"
+  ],
+  "cases": [
+    "library-of-alexandria",
+    "scroll-to-codex",
+    "yongle-encyclopedia",
+    "maya-codices"
+  ],
+  "first_probe": "Find out whether a dataset of last attestations for lost Greek or Latin works already exists."
+}

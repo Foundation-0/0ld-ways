@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "aboriginal-sea-level-memory",
+  "title": "Aboriginal stories of drowned coasts",
+  "threads": [
+    "L4"
+  ],
+  "role": "supports",
+  "region": "southeast-asia-oceania",
+  "era": "deep-time",
+  "medium": "oral",
+  "claim": "Nunn and Reid collected stories from about twenty places around the Australian coast that describe a time when the shoreline lay further out and land now under water was dry. Matching each story to the depth of the features described, they argue that the stories record sea-level rise that ended about 7,000 years ago.",
+  "bearing": "If the dating holds, oral tradition can carry specific factual content across several hundred generations, far longer than is usually assumed.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The dating depends on matching a story to an underwater feature, with no independent check on the match.",
+    "No null model has been run: how often would an arbitrary coastal story fit some drowned feature?"
+  ],
+  "leads": [
+    {
+      "cite": "Nunn, P. D. and Reid, N. J., 'Aboriginal Memories of Inundation of the Australian Coast Dating from More than 7000 Years Ago', Australian Geographer 47 (2016)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Nunn, P., The Edge of Memory: Ancient Stories, Oral Tradition and the Post-Glacial World (2018)",
+      "kind": "popular",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "What do the communities who hold the stories say about how they are checked and passed on?"
+  ]
+}

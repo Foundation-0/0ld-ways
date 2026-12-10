@@ -1,0 +1,23 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-L6-02",
+  "thread": "L6",
+  "title": "There are results in Mendel's position now",
+  "statement": "The current literature contains correct, published results that are going unused, and they can be picked out in advance by measurable features.",
+  "prediction": "Papers that later became 'sleeping beauties' differ at publication from matched controls, in features such as the distance between their vocabulary and that of the field which eventually adopts them.",
+  "falsifier": "No feature available at publication separates later-awakened papers from matched controls better than chance.",
+  "control": "Controls matched on field, year and venue; features computed only from information available at publication.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "van Raan, A. F. J., 'Sleeping Beauties in science', Scientometrics 59 (2004)",
+    "Ke, Q. et al., 'Defining and identifying Sleeping Beauties in science', PNAS 112 (2015)"
+  ],
+  "cases": [
+    "mendel",
+    "explore-exploit",
+    "kantorovich-linear-programming",
+    "h-pylori"
+  ],
+  "first_probe": "Read Ke et al. for what is already known about predictors."
+}

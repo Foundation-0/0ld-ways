@@ -1,0 +1,51 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "proxy-trap-names",
+  "title": "One trap, many names",
+  "threads": [
+    "P1",
+    "P3"
+  ],
+  "role": "supports",
+  "region": "global",
+  "era": "contemporary",
+  "medium": "print",
+  "claim": "The observation that a measure stops tracking its target once it is used as a target was stated separately in several fields within a few years: by Goodhart for monetary policy (1975), Campbell for social indicators (1976), Lucas for the evaluation of economic policy (1976) and Kerr for rewards in organisations (1975). Related ideas arose separately as overfitting in statistics, surrogate endpoints in medicine, teaching to the test in education and specification gaming in machine learning.",
+  "bearing": "The core evidence for P1 as a missed unification: the same structure named many times with little cross-reference.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "Unifying treatments exist, so the claim that nobody has joined these is false as stated. What is open is whether one formal account covers them.",
+    "Whether the variants are one phenomenon or several is the question, not a premise."
+  ],
+  "leads": [
+    {
+      "cite": "Goodhart, C. A. E., 'Problems of Monetary Management: The U.K. Experience' (1975)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Campbell, D. T., 'Assessing the impact of planned social change', Evaluation and Program Planning 2 (1979)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Lucas, R. E., 'Econometric policy evaluation: A critique', Carnegie-Rochester Conference Series on Public Policy 1 (1976)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Kerr, S., 'On the Folly of Rewarding A, While Hoping for B', Academy of Management Journal 18 (1975)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Manheim, D. and Garrabrant, S., 'Categorizing Variants of Goodhart's Law', arXiv (2018)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Did any of the four 1975-76 authors cite another?"
+  ]
+}

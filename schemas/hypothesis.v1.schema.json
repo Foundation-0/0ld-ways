@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "oldways.hypothesis.v1",
+  "title": "0ld-ways hypothesis record",
+  "description": "One testable claim attached to a thread. The file name is <id>.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "id",
+    "thread",
+    "title",
+    "statement",
+    "prediction",
+    "falsifier",
+    "control",
+    "status",
+    "novelty",
+    "prior_art",
+    "cases",
+    "first_probe"
+  ],
+  "properties": {
+    "schema": {
+      "const": "oldways.hypothesis.v1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^H-[LPV][0-9]+-[0-9]{2}$"
+    },
+    "thread": {
+      "type": "string",
+      "pattern": "^[LPV][0-9]+$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "statement": {
+      "type": "string",
+      "minLength": 1
+    },
+    "prediction": {
+      "description": "What should be observed if the statement holds.",
+      "type": "string",
+      "minLength": 1
+    },
+    "falsifier": {
+      "description": "The result that would count against the statement.",
+      "type": "string",
+      "minLength": 1
+    },
+    "control": {
+      "description": "The null, comparison group or selection rule that keeps the test honest.",
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "description": "See METHOD.md section 3.",
+      "enum": ["untested", "preregistered", "supported", "weakened", "falsified", "retired"]
+    },
+    "novelty": {
+      "description": "Aletheia Law 4. N0 until a full-text prior-art search says otherwise.",
+      "enum": ["N0", "N1", "N2"]
+    },
+    "prior_art": {
+      "description": "Work that already states or tests this, as recalled. Leads, not citations.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "cases": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    },
+    "first_probe": {
+      "description": "The cheapest next step.",
+      "type": "string",
+      "minLength": 1
+    },
+    "notes": {
+      "type": "string",
+      "minLength": 1
+    },
+    "audit": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^AUDIT-[0-9]{3,}$"
+      }
+    }
+  }
+}

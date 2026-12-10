@@ -1,0 +1,34 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "n-rays",
+  "title": "N-rays: a confident claim rightly rejected",
+  "threads": [
+    "L6"
+  ],
+  "role": "cuts_against",
+  "region": "europe",
+  "era": "modern",
+  "medium": "print",
+  "claim": "In 1903 the physicist René Blondlot of Nancy announced a new radiation, N-rays, detected by faint changes in the brightness of a spark or a phosphorescent screen. Many researchers reported confirming it and a large number of papers followed. In 1904 Robert Wood visited the laboratory, secretly removed a prism essential to the apparatus, and found that the observers went on reporting the effect. The rays did not exist.",
+  "bearing": "The control group for L6. A claim that the field resisted and dropped, correctly. Any account of why good results are received late has to explain why this one deserved what it got.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "The number of confirming researchers and papers is recalled only roughly."
+  ],
+  "leads": [
+    {
+      "cite": "Wood, R. W., 'The n-Rays', Nature 70 (1904)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Nye, M. J., 'N-rays: An episode in the history and psychology of science', Historical Studies in the Physical Sciences 11 (1980)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "At the moment of rejection, what distinguished N-rays from continental drift or handwashing?"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "khipu",
+  "title": "Khipu: an unread recording system",
+  "threads": [
+    "L4",
+    "L3"
+  ],
+  "role": "supports",
+  "region": "americas",
+  "era": "medieval",
+  "medium": "artefact",
+  "claim": "The Inka state kept records on knotted cords. The decimal convention for numbers was worked out by Leland Locke in the early twentieth century. Spanish sources say khipu also held narratives and laws, and a church council at Lima in 1583 ordered khipu destroyed. Around a thousand survive. Whether and how they encode language is not settled.",
+  "bearing": "A whole medium whose reading tradition was broken, so the surviving objects hold information that cannot be used.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The count of surviving khipu and the terms of the 1583 order are recalled.",
+    "Claims of phonetic khipu rest on a small number of late examples."
+  ],
+  "leads": [
+    {
+      "cite": "Urton, G., Signs of the Inka Khipu: Binary Coding in the Andean Knotted-String Records (2003)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Hyland, S., 'Writing with Twisted Cords: The Inscriptive Capacity of Andean Khipus', Current Anthropology 58 (2017)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Locke, L. L., The Ancient Quipu or Peruvian Knot Record (1923)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Has any khipu been matched to a surviving Spanish transcription of the same record?"
+  ]
+}

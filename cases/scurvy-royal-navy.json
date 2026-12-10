@@ -1,0 +1,43 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "scurvy-royal-navy",
+  "title": "Scurvy: a cure found, adopted and lost",
+  "threads": [
+    "L2",
+    "P4"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "early-modern",
+  "medium": "print",
+  "claim": "James Lind ran a comparative trial of scurvy treatments in 1747 in which citrus worked. The Royal Navy made lemon juice a standard issue from 1795 and scurvy largely disappeared from the fleet. In the second half of the nineteenth century the Navy changed to West Indian limes, whose juice as prepared carried far less of the active factor, and faster steam voyages hid the difference. By the time of Scott's Antarctic expeditions the leading explanation of scurvy was contaminated tinned food, and expeditions suffered from it. Vitamin C was isolated around 1930.",
+  "bearing": "The practice was held without a correct account of why it worked, so a substitution that looked equivalent destroyed it without anyone noticing.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Lind did not draw the clean conclusion later credited to him, and the preserved juice he recommended was ineffective.",
+    "The date of the change to limes and the reasons for the lower potency are recalled, not checked.",
+    "The single-narrative version owes a good deal to one popular essay."
+  ],
+  "leads": [
+    {
+      "cite": "Carpenter, K. J., The History of Scurvy and Vitamin C (1986)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Lind, J., A Treatise of the Scurvy (1753)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Cegłowski, M., 'Scott and Scurvy', essay (2010)",
+      "kind": "popular",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "When exactly did the Navy change its citrus supply, and was the change remarked on at the time?",
+    "Which expeditions are documented as having suffered scurvy while carrying lime juice?"
+  ]
+}

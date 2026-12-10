@@ -1,0 +1,30 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "english-language-barrier",
+  "title": "Science not written in English",
+  "threads": [
+    "V1",
+    "P6"
+  ],
+  "role": "supports",
+  "region": "global",
+  "era": "contemporary",
+  "medium": "print",
+  "claim": "A survey of scientific documents on biodiversity conservation published in 2014 found that about a third were not in English, and that many of those had no English title or abstract. Reviews and databases that search in English miss them.",
+  "bearing": "A measured share of current knowledge that is in print and invisible to synthesis done in English, including synthesis by a model trained mostly on English text.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The share is recalled and applies to one field in one year."
+  ],
+  "leads": [
+    {
+      "cite": "Amano, T., González-Varo, J. P. and Sutherland, W. J., 'Languages Are Still a Major Barrier to Global Science', PLoS Biology 14 (2016)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "What is the share in the history of science and in ethnography, the fields this repository leans on?"
+  ]
+}

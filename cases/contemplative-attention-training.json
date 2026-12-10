@@ -1,0 +1,40 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "contemplative-attention-training",
+  "title": "Attention as a trainable skill",
+  "threads": [
+    "P5"
+  ],
+  "role": "supports",
+  "region": "south-asia",
+  "era": "antiquity",
+  "medium": "oral",
+  "claim": "Buddhist manuals such as the fifth-century Visuddhimagga lay out graded methods for training attention and describe the stages a practitioner passes through. Comparable disciplines of sustained attention appear in Stoic practice, in Christian hesychasm and in Sufi practice. Controlled studies report that meditation training changes measured attention.",
+  "bearing": "Several traditions hold, in detail, that attention can be trained, and modern measurement gives some support.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The traditions were not all independent; contact between Greek and Indian thought is attested.",
+    "The experimental literature on meditation has well-known problems of method and replication."
+  ],
+  "leads": [
+    {
+      "cite": "Buddhaghosa, Visuddhimagga, trans. Ñāṇamoli as The Path of Purification",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Van Dam, N. T. et al., 'Mind the Hype: A Critical Evaluation and Prescriptive Agenda for Research on Mindfulness and Meditation', Perspectives on Psychological Science 13 (2018)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Hadot, P., Philosophy as a Way of Life: Spiritual Exercises from Socrates to Foucault (1995)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Do the stage descriptions of different traditions agree when compared by people who do not know which is which?"
+  ]
+}

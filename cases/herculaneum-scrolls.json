@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "herculaneum-scrolls",
+  "title": "Reading the Herculaneum scrolls",
+  "threads": [
+    "V1",
+    "L3"
+  ],
+  "role": "cuts_against",
+  "region": "europe",
+  "era": "antiquity",
+  "medium": "manuscript",
+  "claim": "Papyrus rolls carbonised at Herculaneum in 79 CE cannot be unrolled without destroying them. In 2023 and 2024, entrants to the Vesuvius Challenge used X-ray tomography and machine learning to detect ink inside a rolled scroll, and read columns of a previously unknown Greek philosophical text, thought to be by Philodemus.",
+  "bearing": "Cuts against the view that the move to machine reading only narrows what survives. Here the new medium recovered text that every earlier medium had lost.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Details of the prize, the team and the amount of text read are recalled and need checking."
+  ],
+  "leads": [
+    {
+      "cite": "Vesuvius Challenge, 2023 Grand Prize announcement (February 2024)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Parsons, S. et al., 'EduceLab-Scrolls: Verifiable Recovery of Text from Herculaneum Papyri using X-ray CT', arXiv (2023)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "How is a reading verified independently of the model that produced it?"
+  ]
+}

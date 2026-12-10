@@ -1,0 +1,41 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "antikythera-mechanism",
+  "title": "The Antikythera mechanism",
+  "threads": [
+    "L6",
+    "L1"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "antiquity",
+  "medium": "artefact",
+  "claim": "A geared bronze device recovered from a shipwreck of about the first century BCE computed the positions of the sun and moon, eclipse cycles and calendar cycles with at least thirty gears, including a pin-and-slot arrangement that reproduces the moon's varying speed. No other geared mechanism of comparable complexity is known from the following thousand years.",
+  "bearing": "Evidence of a craft tradition for which almost no text survives. One object stands for a line of work whose other products and methods are gone.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Its date and place of manufacture are estimates.",
+    "Literary references to planetary models by Archimedes and Posidonius suggest it was not unique, which makes the missing tradition larger, not smaller."
+  ],
+  "leads": [
+    {
+      "cite": "Freeth, T. et al., 'Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism', Nature 444 (2006)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Price, D. de S., 'Gears from the Greeks: The Antikythera Mechanism, a Calendar Computer from ca. 80 B.C.', Transactions of the American Philosophical Society 64 (1974)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Cicero, De re publica I.21-22",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "What is the next oldest surviving geared device, and what links, if any, connect it to this one?"
+  ]
+}

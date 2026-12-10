@@ -1,0 +1,25 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-P6-02",
+  "thread": "P6",
+  "title": "Vocabulary distance predicts rediscovery lag",
+  "statement": "How long a result takes to cross from one field to another depends on how different the two fields' words for the same idea are, more than on how far apart the fields are in the citation network.",
+  "prediction": "Across dated chains of rediscovery, the gap in years correlates with a measure of mismatch in terminology at the time.",
+  "falsifier": "The lag is unrelated to vocabulary distance, or is fully explained by citation distance.",
+  "control": "Vocabulary and citation distance are measured only from literature published before the rediscovery.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "Merton, R. K., 'Singletons and Multiples in Scientific Discovery', Proceedings of the American Philosophical Society 105 (1961)",
+    "Stigler, S. M., 'Stigler's law of eponymy', Transactions of the New York Academy of Sciences 39 (1980)"
+  ],
+  "cases": [
+    "preferential-attachment",
+    "backprop-rediscoveries",
+    "tais-model",
+    "babylonian-jupiter-trapezoid",
+    "kantorovich-linear-programming",
+    "explore-exploit"
+  ],
+  "first_probe": "Tabulate the seed chains of rediscovery with dates and the term each field used."
+}

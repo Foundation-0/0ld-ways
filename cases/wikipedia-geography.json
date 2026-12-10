@@ -1,0 +1,29 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "wikipedia-geography",
+  "title": "The uneven geography of online knowledge",
+  "threads": [
+    "V1"
+  ],
+  "role": "supports",
+  "region": "global",
+  "era": "contemporary",
+  "medium": "digital",
+  "claim": "Studies of Wikipedia by Mark Graham and colleagues found that articles about places are heavily concentrated on Europe and North America, that much of what is written about Africa is written from outside it, and that the pattern persists across language editions.",
+  "bearing": "Wikipedia is a major input to language models, so its coverage map is a first estimate of where this repository's seed is likely to be thin.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The findings are about a decade old and are recalled in outline."
+  ],
+  "leads": [
+    {
+      "cite": "Graham, M., Hogan, B., Straumann, R. K. and Medhat, A., 'Uneven Geographies of User-Generated Information: Patterns of Increasing Informational Poverty', Annals of the Association of American Geographers 104 (2014)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Is there a comparable map for the scholarly literature on the history of knowledge?"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "mendel",
+  "title": "Mendel's thirty-four years",
+  "threads": [
+    "L6",
+    "P6"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "modern",
+  "medium": "print",
+  "claim": "Gregor Mendel published his experiments on inheritance in peas in 1866, in the proceedings of the natural history society of Brno. The paper was cited only a handful of times before 1900, when three botanists arrived at similar results and found it.",
+  "bearing": "The standard example of a correct result in print that the field could not yet use.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "'Ignored' overstates it: the paper was distributed and occasionally cited, though not as a general theory of heredity.",
+    "Whether the rediscoverers were independent of Mendel is disputed."
+  ],
+  "leads": [
+    {
+      "cite": "Mendel, G., 'Versuche über Pflanzen-Hybriden', Verhandlungen des naturforschenden Vereines in Brünn 4 (1866)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Olby, R., Origins of Mendelism (2nd ed., 1985)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Who did cite the paper before 1900, and for what?"
+  ]
+}

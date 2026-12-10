@@ -1,0 +1,44 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "golden-rule",
+  "title": "The golden rule across traditions",
+  "threads": [
+    "P5"
+  ],
+  "role": "ambiguous",
+  "region": "global",
+  "era": "antiquity",
+  "medium": "manuscript",
+  "claim": "A rule of treating others as one would wish to be treated, or of not doing to others what one would not want done to oneself, is stated in the Analects of Confucius, in a saying attributed to Hillel, in the Gospels, in the Mahābhārata and in other traditions.",
+  "bearing": "A convergence that could reflect a discovered truth about social life, a shared feature of human moral psychology or simply the logic of reciprocity among people who must cooperate. P5 needs a way to tell these apart.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "The formulations differ in ways that matter: positive and negative forms, and who counts as 'others'."
+  ],
+  "leads": [
+    {
+      "cite": "Confucius, Analects 15.24",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Babylonian Talmud, Shabbat 31a",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Gospel of Matthew 7:12",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Wattles, J., The Golden Rule (1996)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Are there well-documented moral traditions that lack any such rule?"
+  ]
+}

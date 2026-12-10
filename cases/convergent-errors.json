@@ -1,0 +1,29 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "convergent-errors",
+  "title": "Convergent errors: elements, humours and the stars",
+  "threads": [
+    "P5"
+  ],
+  "role": "cuts_against",
+  "region": "global",
+  "era": "antiquity",
+  "medium": "manuscript",
+  "claim": "Greek, Indian and Chinese thought each developed a theory in which a small set of elements or phases makes up the world and their balance governs health. Astrology arose or was adopted in Mesopotamia, Greece, India, China and Mesoamerica. Almost every astronomical tradition placed the Earth at rest at the centre.",
+  "bearing": "Traditions converge on errors too. Agreement may show what human minds find natural to believe, which is evidence about minds and not about the world.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The element theories differ in number and kind, and some passed between cultures, so this is not clean independent convergence either."
+  ],
+  "leads": [
+    {
+      "cite": "Lloyd, G. E. R. and Sivin, N., The Way and the Word: Science and Medicine in Early China and Greece (2002)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Which of these theories arose without contact, on current evidence?"
+  ]
+}

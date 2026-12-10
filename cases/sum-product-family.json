@@ -1,0 +1,32 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "sum-product-family",
+  "title": "One algorithm behind many",
+  "threads": [
+    "P3"
+  ],
+  "role": "supports",
+  "region": "global",
+  "era": "contemporary",
+  "medium": "print",
+  "claim": "The forward-backward algorithm for hidden Markov models, the Viterbi algorithm, the Kalman filter, Pearl's belief propagation, the decoding of turbo and low-density parity-check codes and certain fast transforms were developed separately in speech, control, artificial intelligence and communications. Around 2000 they were shown to be instances of one message-passing algorithm on a graph.",
+  "bearing": "A case in which the unification was carried out, with an explicit construction. It shows what a finished P3 result looks like.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [],
+  "leads": [
+    {
+      "cite": "Kschischang, F. R., Frey, B. J. and Loeliger, H.-A., 'Factor graphs and the sum-product algorithm', IEEE Transactions on Information Theory 47 (2001)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Aji, S. M. and McEliece, R. J., 'The generalized distributive law', IEEE Transactions on Information Theory 46 (2000)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "How long did each field use its own algorithm before the common form was published?"
+  ]
+}

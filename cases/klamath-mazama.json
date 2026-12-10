@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "klamath-mazama",
+  "title": "The Klamath account of Mount Mazama",
+  "threads": [
+    "L4"
+  ],
+  "role": "supports",
+  "region": "americas",
+  "era": "deep-time",
+  "medium": "oral",
+  "claim": "Klamath tradition describes a battle between the spirit of the mountain and the spirit of the sky that ended with the mountain's collapse, at the place where Crater Lake now lies. Mount Mazama erupted and collapsed about 7,700 years ago.",
+  "bearing": "A second, independent candidate for oral memory at the scale of millennia, tied to a single dated event.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The story was written down in the nineteenth century, after contact; later shaping cannot be excluded.",
+    "People were present, since artefacts lie under the ash, but presence is not transmission."
+  ],
+  "leads": [
+    {
+      "cite": "Vitaliano, D. B., Legends of the Earth: Their Geologic Origins (1973)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Clark, E. E., Indian Legends of the Pacific Northwest (1953)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "What is the earliest recorded version, and who recorded it?"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "simeulue-smong",
+  "title": "Smong: the Simeulue tsunami tradition",
+  "threads": [
+    "L4"
+  ],
+  "role": "supports",
+  "region": "southeast-asia-oceania",
+  "era": "modern",
+  "medium": "oral",
+  "claim": "On Simeulue island, off Sumatra, a tradition dating from a tsunami in 1907 taught that when the ground shakes and the sea draws back, people must run to high ground. In the tsunami of December 2004 the island was close to the epicentre and had a population of roughly 78,000. Seven people died.",
+  "bearing": "Oral transmission across three generations did better than every formal warning system in the region on the day.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Population and death figures are recalled.",
+    "Terrain and the short distance to high ground also favoured Simeulue."
+  ],
+  "leads": [
+    {
+      "cite": "McAdoo, B. G. et al., 'Smong: How an Oral History Saved Thousands on Indonesia's Simeulue Island during the December 2004 and March 2005 Tsunamis', Earthquake Spectra 22 (2006)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "How did nearby islands of similar terrain and no such tradition fare?"
+  ]
+}

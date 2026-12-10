@@ -1,0 +1,34 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "semmelweis",
+  "title": "Semmelweis and handwashing",
+  "threads": [
+    "L6"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "modern",
+  "medium": "print",
+  "claim": "In 1847 Ignaz Semmelweis showed at the Vienna General Hospital that deaths from childbed fever fell sharply when doctors washed their hands in chlorinated lime between the dissecting room and the maternity ward. His conclusion was resisted, and the practice did not spread until germ theory supplied a mechanism some twenty years later.",
+  "bearing": "A practice with strong evidence and no accepted mechanism, rejected by the people it implicated.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "The usual telling is simplified: he published late and argued badly, and others had made similar observations."
+  ],
+  "leads": [
+    {
+      "cite": "Semmelweis, I., Die Aetiologie, der Begriff und die Prophylaxis des Kindbettfiebers (1861)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Nuland, S. B., The Doctors' Plague: Germs, Childbed Fever, and the Strange Story of Ignác Semmelweis (2003)",
+      "kind": "popular",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "How quickly did mortality rise again in Vienna after he left?"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "tais-model",
+  "title": "Tai's model: the trapezoid rule, again",
+  "threads": [
+    "P6",
+    "P3"
+  ],
+  "role": "supports",
+  "region": "americas",
+  "era": "contemporary",
+  "medium": "print",
+  "claim": "In 1994 a medical journal published a method for finding the area under a glucose curve by dividing it into strips and summing them. The paper presented this as a new model and named it after its author. It is the trapezoid rule. Other papers cited it as a method for some years.",
+  "bearing": "Elementary mathematics had not crossed into a neighbouring field's working knowledge. With the Babylonian and medieval cases, it makes three separate arrivals at one idea.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "How often it was cited, and how many citing papers used it uncritically, are to be checked."
+  ],
+  "leads": [
+    {
+      "cite": "Tai, M. M., 'A Mathematical Model for the Determination of Total Area Under Glucose Tolerance and Other Metabolic Curves', Diabetes Care 17 (1994)",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "What did the published replies to the paper say?"
+  ]
+}

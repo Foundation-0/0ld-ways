@@ -1,0 +1,34 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "aristarchus-heliocentrism",
+  "title": "Aristarchus and the moving Earth",
+  "threads": [
+    "L6"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "antiquity",
+  "medium": "manuscript",
+  "claim": "Archimedes reports in the Sand-Reckoner that Aristarchus of Samos, in the third century BCE, proposed that the Earth goes round the Sun and that the fixed stars are immensely distant. Seleucus of Seleucia is said to have defended the idea a century later. It was not adopted, and Aristarchus's own treatment is lost.",
+  "bearing": "A correct hypothesis that lacked the observations and the physics to win, and whose supporting argument did not survive.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "Its rejection was reasonable on the evidence then available, notably the absence of visible stellar parallax."
+  ],
+  "leads": [
+    {
+      "cite": "Archimedes, The Sand-Reckoner, opening section",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Heath, T. L., Aristarchus of Samos: The Ancient Copernicus (1913)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "What arguments did Seleucus give, according to the surviving reports?"
+  ]
+}

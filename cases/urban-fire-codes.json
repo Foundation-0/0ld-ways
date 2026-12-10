@@ -1,0 +1,30 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "urban-fire-codes",
+  "title": "The end of the great city fires",
+  "threads": [
+    "P2"
+  ],
+  "role": "cuts_against",
+  "region": "europe",
+  "era": "modern",
+  "medium": "artefact",
+  "claim": "Fires that destroyed large parts of cities were a regular event into the nineteenth century. In wealthy countries they largely stopped after building codes, less flammable materials, piped water and professional fire services. Suppressing small urban fires did not lead to larger ones later.",
+  "bearing": "Suppression of small failures that worked. It suggests the scope condition for P2: in a city, small fires do not consume a stock that would otherwise build up.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "This framing is the recorder's and has not been checked against fire-loss statistics.",
+    "Wartime firestorms and fires at the edge of wildland are exceptions to examine."
+  ],
+  "leads": [
+    {
+      "cite": "Pyne, S. J., Fire: A Brief History (2001)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Is there a long series of urban fire losses per head for any country?"
+  ]
+}

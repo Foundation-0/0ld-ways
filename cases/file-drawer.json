@@ -1,0 +1,35 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "file-drawer",
+  "title": "The file drawer: negative results that are never published",
+  "threads": [
+    "L3",
+    "P6"
+  ],
+  "role": "supports",
+  "region": "global",
+  "era": "contemporary",
+  "medium": "print",
+  "claim": "Studies that find no effect are published less often than those that find one. In an analysis of antidepressant trials registered with the US Food and Drug Administration, nearly all the trials the agency judged positive were published, while most of those judged negative or questionable were either unpublished or published as if positive.",
+  "bearing": "Publication is a medium with its own filter, and what it drops is knowledge of what does not work.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "The trial counts are to be checked."
+  ],
+  "leads": [
+    {
+      "cite": "Turner, E. H. et al., 'Selective Publication of Antidepressant Trials and Its Influence on Apparent Efficacy', New England Journal of Medicine 358 (2008)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Rosenthal, R., 'The file drawer problem and tolerance for null results', Psychological Bulletin 86 (1979)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "Has trial registration changed the rate?"
+  ]
+}

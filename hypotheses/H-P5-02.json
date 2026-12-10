@@ -1,0 +1,23 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-P5-02",
+  "thread": "P5",
+  "title": "Convergence tracks minds, not the world",
+  "statement": "Agreement between independent traditions is good evidence for claims about human experience and poor evidence for claims about external nature.",
+  "prediction": "Sorted by subject, convergent claims about experience and conduct hold up under test at a clearly higher rate than convergent claims about the physical world, and the latter hold up at about the rate of single-tradition claims.",
+  "falsifier": "Convergent claims about nature hold up as well as convergent claims about experience.",
+  "control": "Subjects are classified before outcomes are looked up; the single-tradition rate in each subject is the baseline.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "the cognitive science of religion (Boyer) and work on intuitive physics and folk biology (Atran; Carey)",
+    "the framing is the recorder's and needs a prior-art search"
+  ],
+  "cases": [
+    "convergent-errors",
+    "mercury-medicine",
+    "stoicism-cbt",
+    "golden-rule"
+  ],
+  "first_probe": "List ten convergent claims about nature and ten about experience from the comparative literature, and look up each."
+}

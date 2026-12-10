@@ -1,0 +1,36 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "artemisinin-ge-hong",
+  "title": "Artemisinin and a fourth-century handbook",
+  "threads": [
+    "P4",
+    "P6"
+  ],
+  "role": "supports",
+  "region": "east-asia",
+  "era": "antiquity",
+  "medium": "manuscript",
+  "claim": "In the search for a new malaria drug in China around 1971, hot-water extracts of sweet wormwood gave inconsistent results. Tu Youyou returned to a fourth-century handbook by Ge Hong, which says to soak the plant in cold water and wring out the juice, inferred that heat was destroying the active compound, and changed to a low-temperature solvent. The resulting extract was highly effective. She shared the Nobel Prize in 2015.",
+  "bearing": "A procedural detail in an old text carried the decisive information, and nobody, including the text, said why the detail mattered.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "The programme screened a very large number of traditional remedies and most led nowhere, so the base rate matters.",
+    "The account relies largely on Tu's own later telling."
+  ],
+  "leads": [
+    {
+      "cite": "Tu Youyou, 'The discovery of artemisinin (qinghaosu) and gifts from Chinese medicine', Nature Medicine 17 (2011)",
+      "kind": "primary",
+      "checked": false
+    },
+    {
+      "cite": "Ge Hong, Zhouhou beiji fang (Handbook of Prescriptions for Emergencies), c. 340 CE",
+      "kind": "primary",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "How many remedies did the programme screen, and how many yielded a usable drug?"
+  ]
+}

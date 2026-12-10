@@ -1,0 +1,36 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "phage-therapy",
+  "title": "Phage therapy",
+  "threads": [
+    "L6",
+    "L3"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "modern",
+  "medium": "print",
+  "claim": "Félix d'Herelle described viruses that kill bacteria in 1917 and used them to treat infections. After antibiotics arrived, the approach was largely dropped in western Europe and North America. It continued in the Soviet Union, notably at the institute d'Herelle helped to found in Tbilisi, with a literature mostly in Russian and Georgian. Interest returned with antibiotic resistance.",
+  "bearing": "Knowledge kept alive in one place and one group of languages while the rest of the field forgot it.",
+  "evidence_status": "recalled",
+  "confidence": "high",
+  "caveats": [
+    "The early Western trials were poorly controlled, so dropping the approach was not unreasonable.",
+    "The quality of the Soviet-era evidence is uneven."
+  ],
+  "leads": [
+    {
+      "cite": "Summers, W. C., Félix d'Herelle and the Origins of Molecular Biology (1999)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Chanishvili, N., 'Phage therapy: history from Twort and d'Herelle through Soviet experience to current approaches', Advances in Virus Research 83 (2012)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "How much of the Soviet-era literature has been translated or re-examined?"
+  ]
+}

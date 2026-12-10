@@ -1,0 +1,17 @@
+{
+  "schema": "oldways.hypothesis.v1",
+  "id": "H-V1-02",
+  "thread": "V1",
+  "title": "Model recall fails on detail before it fails on substance",
+  "statement": "Claims recalled by a language model are wrong more often in their numbers, dates and attributions than in their main point.",
+  "prediction": "When the seed cases are sourced, the corrections recorded fall mostly in the `number`, `date` and `attribution` kinds, and fewer than one case in ten needs its headline claim corrected.",
+  "falsifier": "Headline corrections are as common as corrections of detail, or more than one case in ten is retracted.",
+  "control": "The origin answer and the seed commit are frozen. Every correction is logged in the case record with its kind, and the cases to source first are drawn at random.",
+  "status": "untested",
+  "novelty": "N0",
+  "prior_art": [
+    "the literature on factual errors and fabricated citations in language-model output; no specific study is recalled with confidence"
+  ],
+  "cases": [],
+  "first_probe": "Source ten seed cases chosen by a random draw and log the corrections."
+}

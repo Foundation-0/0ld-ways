@@ -1,0 +1,36 @@
+{
+  "schema": "oldways.case.v1",
+  "id": "irish-potato-famine",
+  "title": "The Lumper and the blight",
+  "threads": [
+    "P2",
+    "P1",
+    "L4"
+  ],
+  "role": "supports",
+  "region": "europe",
+  "era": "modern",
+  "medium": "embodied",
+  "claim": "By the 1840s much of the Irish poor depended on one high-yielding potato variety, the Lumper, propagated by cuttings and so genetically uniform. When late blight arrived in 1845 it destroyed the crop across the country. In the Andes, where the potato was domesticated, farmers grew many varieties together.",
+  "bearing": "Selecting for yield removed the variation that had limited losses, and the diversity practised by the crop's original growers did not travel with the crop.",
+  "evidence_status": "recalled",
+  "confidence": "medium",
+  "caveats": [
+    "The death toll owed as much to land tenure, food exports and relief policy as to the biology."
+  ],
+  "leads": [
+    {
+      "cite": "Ó Gráda, C., Ireland's Great Famine: Interdisciplinary Perspectives (2006)",
+      "kind": "scholarly",
+      "checked": false
+    },
+    {
+      "cite": "Zimmerer, K. S., Changing Fortunes: Biodiversity and Peasant Livelihood in the Peruvian Andes (1996)",
+      "kind": "scholarly",
+      "checked": false
+    }
+  ],
+  "open_questions": [
+    "How did regions of Europe that grew several varieties fare in the same years?"
+  ]
+}
