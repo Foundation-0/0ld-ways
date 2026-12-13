@@ -35,7 +35,7 @@ jobs:
           set -euo pipefail
           export PYTHONDONTWRITEBYTECODE=1
           TMP_DIR=$(mktemp -d)
-          trap 'rm -rf "$TMP_DIR"' EXIT
+          trap 'rm -rf "${TMP_DIR:?}"' EXIT
           python3 -I -B tools/oldways.py check > "$TMP_DIR/out1.txt"
           python3 -I -O -B tools/oldways.py check > "$TMP_DIR/out2.txt"
           python3 -I -B -W error tools/oldways.py check > "$TMP_DIR/out3.txt"
